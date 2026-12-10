@@ -1,0 +1,21 @@
+dataset,k,inertia,normalized_chord_gap,selected
+Seeds,1,1470.00000000,0.00000000,False
+Seeds,2,659.17175449,0.52951373,False
+Seeds,3,430.65897315,0.59894760,True
+Seeds,4,371.30172128,0.53473388,False
+Seeds,5,326.30618276,0.45917316,False
+Seeds,6,288.95334687,0.37757404,False
+Seeds,7,262.31619499,0.28750859,False
+Seeds,8,239.94925706,0.19406931,False
+Seeds,9,222.84934891,0.09646861,False
+Seeds,10,204.31657828,0.00000000,False
+Wholesale Customers,1,2640.00000000,0.00000000,False
+Wholesale Customers,2,1844.06406875,0.35485618,False
+Wholesale Customers,3,1553.41272206,0.41390200,True
+Wholesale Customers,4,1386.86274139,0.40029477,False
+Wholesale Customers,5,1266.14936150,0.35985328,False
+Wholesale Customers,6,1174.53639670,0.30237543,False
+Wholesale Customers,7,1086.35869996,0.24288647,False
+Wholesale Customers,8,1022.18862212,0.16934265,False
+Wholesale Customers,9,973.14148299,0.08694536,False
+Wholesale Customers,10,931.86307446,0.00000000,False

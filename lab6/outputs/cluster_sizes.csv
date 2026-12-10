@@ -1,0 +1,19 @@
+dataset,algorithm,cluster,objects
+Seeds,K-Means,0,72
+Seeds,K-Means,1,67
+Seeds,K-Means,2,71
+Seeds,DBSCAN,-1,55
+Seeds,DBSCAN,0,106
+Seeds,DBSCAN,1,49
+Seeds,Agglomerative,0,73
+Seeds,Agglomerative,1,70
+Seeds,Agglomerative,2,67
+Wholesale Customers,K-Means,0,145
+Wholesale Customers,K-Means,1,212
+Wholesale Customers,K-Means,2,83
+Wholesale Customers,DBSCAN,-1,122
+Wholesale Customers,DBSCAN,0,311
+Wholesale Customers,DBSCAN,1,7
+Wholesale Customers,Agglomerative,0,262
+Wholesale Customers,Agglomerative,1,53
+Wholesale Customers,Agglomerative,2,125

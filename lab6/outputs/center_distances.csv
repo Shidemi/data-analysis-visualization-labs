@@ -1,0 +1,15 @@
+dataset,algorithm,cluster_a,cluster_b,distance
+Seeds,K-Means,0,1,5.15281609
+Seeds,K-Means,0,2,2.63154455
+Seeds,K-Means,1,2,3.39336110
+Seeds,DBSCAN,0,1,4.34169471
+Seeds,Agglomerative,0,1,3.49125712
+Seeds,Agglomerative,0,2,2.58442381
+Seeds,Agglomerative,1,2,5.06432710
+Wholesale Customers,K-Means,0,1,2.74065882
+Wholesale Customers,K-Means,0,2,2.55443139
+Wholesale Customers,K-Means,1,2,3.09611478
+Wholesale Customers,DBSCAN,0,1,3.09522607
+Wholesale Customers,Agglomerative,0,1,2.71144793
+Wholesale Customers,Agglomerative,0,2,2.75919847
+Wholesale Customers,Agglomerative,1,2,2.83415693
