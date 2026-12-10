@@ -1,0 +1,101 @@
+Transaction ID,Customer ID,Purchase Date,Age,Gender,Location,Online/Offline,Online Store,Category,Item Purchased,Brand,Color,Size,Quantity,Purchase Amount (₹),Discount (%),Festival/Sale,Shipping Charge (₹),Delivery Speed,Delivery Time (Days),Subscription Status,Payment Method,Review Rating,Return Status,Previous Purchases,Frequency of Purchases
+TXN502202,CUST100723,2024-03-29,23,Male,Jaipur,Online,Myntra,Clothing,Dress,H&M,Beige,S,1,1410,66,,99,Same Day,1,No,EMI,4,Not Returned,5,Weekly
+TXN507906,CUST102563,2023-12-10,35,Male,Indore,Offline,,Clothing,Jacket,Zara,Black,L,1,2763,52,,0,,0,Yes,EMI,5,Returned,6,Monthly
+TXN504716,CUST101575,2023-05-10,31,Male,Bangalore,Online,Myntra,Accessories,Sunglasses,Bata,Green,,1,515,14,Amazon Great Summer Sale,199,Standard,8,No,Credit Card,5,Not Returned,0,Fortnightly
+TXN500908,CUST100255,2023-12-16,24,Female,Hyderabad,Offline,,Clothing,T-shirt,H&M,Brown,XXL,1,1287,57,,0,,0,Yes,Credit Card,5,Not Returned,2,Quarterly
+TXN500100,CUST100024,2023-11-27,50,Male,Chennai,Online,Myntra,Accessories,Backpack,Allen Solly,White,Free Size,1,891,24,,199,Standard,4,Yes,Credit Card,5,Not Returned,2,Weekly
+TXN500892,CUST100252,2024-04-08,25,Male,Pune,Online,Ajio,Clothing,T-shirt,Zara,Pink,XXL,1,3312,38,,49,Standard,8,No,EMI,2,Returned,0,Rarely
+TXN503038,CUST100979,2023-02-12,41,Female,Delhi,Offline,,Footwear,Boots,HRX,Pink,10,1,1056,47,,0,,0,No,UPI,5,Not Returned,0,Monthly
+TXN505293,CUST101731,2024-01-17,55,Male,Visakhapatnam,Offline,,Footwear,Slippers,US Polo,Brown,11,1,2074,65,,0,,0,No,UPI,5,Not Returned,8,Weekly
+TXN501126,CUST100339,2024-04-10,58,Male,Surat,Offline,,Clothing,Shorts,H&M,Brown,XL,2,1893,55,,0,,0,No,Wallet,5,Not Returned,5,Weekly
+TXN504369,CUST101445,2023-01-29,19,Female,Mumbai,Online,Ajio,Clothing,T-shirt,Nike,Brown,S,1,2609,43,,0,Standard,4,Yes,Debit Card,4,Not Returned,0,Fortnightly
+TXN502875,CUST100935,2023-07-28,57,Female,Bhubaneswar,Online,Myntra,Footwear,Slippers,H&M,Brown,7,1,2265,51,,0,Standard,8,No,Cash on Delivery,3,Returned,1,Weekly
+TXN508148,CUST102628,2024-07-04,43,Female,Pune,Offline,,Footwear,Boots,Campus,Red,9,1,864,22,,0,,0,No,UPI,4,Not Returned,4,Monthly
+TXN501728,CUST100563,2024-01-21,25,Male,Kochi,Online,Ajio,Clothing,Jacket,Bewakoof,Pink,M,2,790,2,Republic Day Sale,0,Standard,5,Yes,Wallet,3,Returned,1,Quarterly
+TXN508099,CUST102614,2024-02-13,22,Female,Ahmedabad,Online,Myntra,Clothing,Saree,Levis,Brown,S,1,3414,49,,99,Standard,5,No,UPI,4,Not Returned,12,Weekly
+TXN503504,CUST101129,2023-10-23,45,Female,Delhi,Online,Shein,Clothing,Saree,Puma,Black,L,2,5442,25,,49,Standard,6,No,Debit Card,4,Returned,3,Weekly
+TXN501048,CUST100319,2024-03-19,50,Female,Kolkata,Online,Myntra,Clothing,Kurta,Allen Solly,Black,M,1,475,10,Holi Sale,79,Express,3,No,Cash on Delivery,5,Not Returned,3,Fortnightly
+TXN505841,CUST101906,2023-02-12,30,Male,Mumbai,Online,Myntra,Accessories,Watch,Zara,Beige,,1,2180,55,,149,Standard,6,No,UPI,4,Not Returned,0,Monthly
+TXN509053,CUST102892,2024-12-28,33,Female,Chennai,Online,Ajio,Accessories,Bag,Roadster,Black,Free Size,1,381,12,End of Season Sale,0,Standard,6,No,Cash on Delivery,4,Not Returned,8,Weekly
+TXN505043,CUST101659,2024-05-28,28,Male,Lucknow,Online,Flipkart,Clothing,Jeans,HRX,Blue,XL,1,446,28,,49,Express,3,No,Credit Card,5,Not Returned,8,Weekly
+TXN500400,CUST100093,2024-08-22,34,Female,Bangalore,Online,Myntra,Clothing,Shirt,Levis,Navy,XXL,2,2871,59,,0,Same Day,1,No,UPI,5,Not Returned,21,Weekly
+TXN504858,CUST101613,2024-12-26,47,Female,Bhubaneswar,Online,Amazon,Accessories,Backpack,HRX,Navy,Free Size,4,504,13,End of Season Sale,0,Standard,7,Yes,UPI,2,Returned,18,Weekly
+TXN509734,CUST103109,2023-06-13,27,Male,Chennai,Online,Flipkart,Footwear,Sandals,Nike,Red,11,1,5007,62,,0,Standard,4,No,UPI,3,Not Returned,2,Fortnightly
+TXN505735,CUST101860,2023-12-07,49,Male,Hyderabad,Online,Amazon,Footwear,Running Shoes,US Polo,Green,7,2,3628,65,,0,Standard,8,Yes,Debit Card,4,Not Returned,3,Weekly
+TXN503200,CUST101018,2024-11-27,19,Female,Hyderabad,Online,Flipkart,Footwear,Running Shoes,Bata,Brown,11,1,1767,41,,0,Standard,4,No,Cash on Delivery,2,Returned,27,Weekly
+TXN501368,CUST100433,2023-12-28,23,Male,Chennai,Online,Myntra,Footwear,Sandals,H&M,Black,9,1,651,9,End of Season Sale,0,Standard,8,No,UPI,3,Not Returned,2,Fortnightly
+TXN502377,CUST100763,2024-12-28,57,Female,Mumbai,Online,Myntra,Footwear,Sandals,Puma,Pink,11,1,3357,4,End of Season Sale,199,Standard,7,No,Cash on Delivery,4,Returned,4,Fortnightly
+TXN503913,CUST101294,2023-05-19,57,Female,Visakhapatnam,Online,Amazon,Accessories,Bag,Allen Solly,Pink,Free Size,1,214,42,,0,Standard,6,Yes,UPI,2,Returned,0,Quarterly
+TXN503539,CUST101135,2024-08-31,20,Male,Pune,Offline,,Clothing,Shirt,H&M,Black,XS,1,610,69,,0,,0,No,Debit Card,5,Not Returned,11,Weekly
+TXN500188,CUST100045,2024-04-30,58,Male,Hyderabad,Online,Meesho,Accessories,Bag,Max,Green,Free Size,1,298,44,,0,Same Day,1,Yes,Debit Card,4,Not Returned,5,Weekly
+TXN502796,CUST100907,2024-10-12,25,Female,Surat,Online,Meesho,Footwear,Sandals,Zara,Beige,7,1,3995,25,,0,Standard,4,No,Net Banking,5,Not Returned,0,Rarely
+TXN502266,CUST100735,2023-01-24,46,Female,Noida,Offline,,Clothing,T-shirt,Roadster,Blue,S,2,1554,1,Republic Day Sale,0,,0,Yes,UPI,3,Returned,0,Monthly
+TXN505199,CUST101707,2023-07-21,56,Male,Delhi,Offline,,Clothing,Kurta,H&M,Brown,L,1,1049,69,,0,,0,No,UPI,4,Not Returned,0,Monthly
+TXN509898,CUST103164,2023-12-05,23,Male,Mumbai,Online,Myntra,Clothing,Jacket,Nike,Navy,XL,2,3337,55,,79,Standard,6,No,UPI,4,Not Returned,0,Quarterly
+TXN504789,CUST101593,2023-12-28,18,Female,Mumbai,Online,Ajio,Footwear,Sandals,Max,Grey,10,1,385,14,End of Season Sale,0,Standard,4,No,Debit Card,4,Not Returned,1,Monthly
+TXN505928,CUST101931,2024-09-07,38,Male,Pune,Online,Amazon,Footwear,Slippers,Zara,Grey,8,1,4278,69,,0,Standard,8,No,Credit Card,5,Not Returned,13,Weekly
+TXN501816,CUST100596,2023-09-08,42,Male,Hyderabad,Online,Flipkart,Footwear,Running Shoes,Zara,Beige,11,2,8466,68,,0,Same Day,1,No,EMI,5,Not Returned,2,Monthly
+TXN502860,CUST100933,2024-02-08,45,Male,Kochi,Online,Myntra,Footwear,Slippers,Bata,Black,7,2,3610,70,,0,Standard,7,No,Cash on Delivery,3,Not Returned,6,Weekly
+TXN500976,CUST100284,2023-01-21,36,Male,Patna,Online,Flipkart,Accessories,Socks,US Polo,Green,Free Size,2,426,15,Republic Day Sale,149,Express,4,Yes,Debit Card,5,Not Returned,0,Weekly
+TXN506747,CUST102211,2023-10-21,50,Male,Visakhapatnam,Online,Flipkart,Footwear,Formal Shoes,Roadster,Grey,8,1,1436,59,,0,Express,4,No,UPI,4,Not Returned,6,Weekly
+TXN509794,CUST103125,2024-05-03,55,Male,Bangalore,Online,Meesho,Accessories,Backpack,Bewakoof,Brown,Free Size,2,694,21,,0,Standard,4,Yes,UPI,4,Not Returned,3,Fortnightly
+TXN506382,CUST102099,2024-02-04,28,Male,Bhubaneswar,Online,Myntra,Clothing,Shorts,Nike,White,XL,3,7182,43,,0,Express,4,Yes,Debit Card,5,Not Returned,9,Weekly
+TXN502409,CUST100773,2023-01-04,48,Male,Nagpur,Online,Myntra,Clothing,Jacket,Roadster,Red,S,1,871,69,,99,Standard,8,No,Cash on Delivery,3,Not Returned,0,Monthly
+TXN500079,CUST100017,2024-09-10,23,Female,Kolkata,Online,Myntra,Clothing,Kurta,Zara,Brown,XXL,1,2903,48,,0,Express,2,No,UPI,4,Not Returned,3,Monthly
+TXN501310,CUST100406,2023-04-24,36,Male,Delhi,Online,Ajio,Clothing,Jeans,H&M,Blue,S,1,996,24,,0,Standard,4,Yes,UPI,4,Not Returned,0,Quarterly
+TXN508990,CUST102871,2024-11-13,58,Male,Mumbai,Online,Myntra,Clothing,Shorts,Zara,Yellow,XL,1,1862,60,,0,Express,2,Yes,UPI,5,Not Returned,1,Monthly
+TXN500037,CUST100010,2023-01-04,40,Male,Kolkata,Online,Amazon,Clothing,Jacket,Roadster,Grey,S,1,1200,43,,79,Standard,5,No,Wallet,5,Not Returned,0,Fortnightly
+TXN502583,CUST100840,2023-12-22,30,Female,Chennai,Offline,,Clothing,Dress,HRX,Beige,L,4,546,14,End of Season Sale,0,,0,Yes,UPI,4,Not Returned,2,Weekly
+TXN501416,CUST100453,2023-09-18,19,Female,Indore,Online,Shein,Clothing,Dress,Allen Solly,Blue,M,1,1041,58,,0,Standard,5,No,Debit Card,5,Not Returned,0,Quarterly
+TXN504460,CUST101484,2023-05-11,35,Female,Surat,Online,Amazon,Accessories,Backpack,Allen Solly,Beige,Free Size,2,389,8,Amazon Great Summer Sale,149,Express,4,No,Net Banking,3,Not Returned,0,Monthly
+TXN509899,CUST103165,2023-06-18,34,Male,Indore,Offline,,Clothing,T-shirt,Allen Solly,Blue,S,1,1282,53,,0,,0,No,Credit Card,5,Not Returned,0,Rarely
+TXN507573,CUST102478,2023-10-09,21,Male,Pune,Online,Myntra,Footwear,Sandals,US Polo,White,11,1,592,15,Big Billion Days,0,Express,2,Yes,UPI,5,Not Returned,6,Weekly
+TXN509877,CUST103153,2024-09-03,51,Male,Delhi,Online,Shein,Clothing,Hoodie,Max,Green,M,1,508,26,,149,Express,2,No,UPI,4,Not Returned,2,Monthly
+TXN501460,CUST100478,2023-12-30,45,Male,Mumbai,Online,Flipkart,Footwear,Running Shoes,H&M,Brown,11,1,626,13,End of Season Sale,0,Standard,8,Yes,Cash on Delivery,4,Not Returned,0,Monthly
+TXN500652,CUST100165,2024-08-19,52,Male,Delhi,Online,Shein,Clothing,Kurta,Allen Solly,Red,S,3,3328,41,,0,Standard,4,No,UPI,4,Not Returned,3,Fortnightly
+TXN504806,CUST101598,2023-08-15,53,Male,Pune,Online,Flipkart,Accessories,Wallet,HRX,Brown,,1,130,0,Independence Day Sale,49,Express,3,No,UPI,4,Not Returned,3,Fortnightly
+TXN504760,CUST101588,2024-08-11,54,Male,Visakhapatnam,Offline,,Clothing,Hoodie,Bewakoof,Green,M,1,873,15,Independence Day Sale,0,,0,No,Cash on Delivery,4,Not Returned,3,Fortnightly
+TXN505626,CUST101830,2023-08-15,32,Female,Jaipur,Online,Shein,Accessories,Bag,Max,Yellow,Free Size,2,477,11,Independence Day Sale,0,Standard,4,No,UPI,4,Not Returned,2,Fortnightly
+TXN503085,CUST100990,2024-12-11,32,Female,Indore,Offline,,Clothing,Dress,Bewakoof,Grey,XL,1,432,41,,0,,0,No,Credit Card,5,Not Returned,6,Fortnightly
+TXN504284,CUST101407,2023-07-09,54,Male,Hyderabad,Online,Flipkart,Footwear,Boots,Campus,Grey,9,3,1940,67,,0,Standard,6,Yes,UPI,3,Returned,1,Fortnightly
+TXN502221,CUST100728,2023-07-12,38,Female,Bhubaneswar,Online,Ajio,Footwear,Slippers,Zara,Red,11,1,3584,35,,0,Standard,8,Yes,Credit Card,5,Not Returned,3,Fortnightly
+TXN508039,CUST102600,2023-03-25,54,Male,Kolkata,Offline,,Footwear,Running Shoes,Bata,Grey,10,1,1893,70,,0,,0,No,Cash on Delivery,4,Not Returned,0,Monthly
+TXN501027,CUST100311,2024-08-12,46,Male,Pune,Online,Meesho,Footwear,Running Shoes,Max,White,7,1,551,8,Independence Day Sale,0,Express,4,Yes,UPI,4,Not Returned,5,Fortnightly
+TXN500637,CUST100160,2024-03-21,59,Male,Mumbai,Online,Amazon,Footwear,Sandals,Max,Beige,8,1,228,1,Holi Sale,79,Standard,8,No,Debit Card,4,Not Returned,1,Fortnightly
+TXN508207,CUST102653,2023-01-12,33,Female,Pune,Online,Flipkart,Footwear,Sandals,Campus,Brown,10,1,4202,51,,0,Standard,7,Yes,Wallet,4,Not Returned,1,Weekly
+TXN507745,CUST102515,2023-04-05,52,Male,Mumbai,Offline,,Clothing,T-shirt,Zara,Beige,S,1,2116,23,,0,,0,Yes,Credit Card,4,Not Returned,1,Monthly
+TXN506589,CUST102171,2024-08-25,49,Female,Chennai,Online,Myntra,Clothing,Kurta,Max,Grey,M,1,514,52,,0,Express,3,Yes,Debit Card,5,Not Returned,4,Fortnightly
+TXN509174,CUST102934,2023-07-28,51,Male,Indore,Online,Flipkart,Clothing,Shirt,HRX,Red,L,3,1346,41,,149,Express,3,No,Cash on Delivery,3,Not Returned,0,Monthly
+TXN501230,CUST100374,2024-12-20,55,Male,Mumbai,Online,Flipkart,Accessories,Socks,Bewakoof,Beige,Free Size,4,616,15,End of Season Sale,49,Express,3,No,UPI,4,Not Returned,0,Rarely
+TXN507687,CUST102504,2024-03-28,20,Female,Kolkata,Offline,,Clothing,Dress,Roadster,Black,M,2,2268,49,,0,,0,No,Debit Card,4,Not Returned,9,Weekly
+TXN508810,CUST102824,2023-08-10,44,Female,Chennai,Online,Amazon,Footwear,Running Shoes,Puma,Black,6,2,4278,9,Independence Day Sale,0,Standard,6,Yes,Credit Card,3,Not Returned,3,Fortnightly
+TXN503036,CUST100978,2024-01-23,32,Male,Chandigarh,Offline,,Clothing,Shorts,Puma,Pink,L,1,213,6,Republic Day Sale,0,,0,No,Cash on Delivery,5,Not Returned,0,Quarterly
+TXN506946,CUST102278,2023-03-01,33,Male,Mumbai,Online,Shein,Accessories,Sunglasses,Zara,Beige,,1,1669,15,Holi Sale,0,Standard,8,Yes,Wallet,5,Not Returned,1,Monthly
+TXN500979,CUST100284,2023-09-29,36,Male,Patna,Online,Flipkart,Footwear,Boots,Max,Yellow,6,2,1477,24,,0,Express,2,Yes,UPI,5,Not Returned,3,Weekly
+TXN500898,CUST100253,2023-08-10,31,Female,Mumbai,Offline,,Clothing,Dress,Zara,Yellow,S,1,909,12,Independence Day Sale,0,,0,No,Debit Card,5,Not Returned,5,Fortnightly
+TXN509033,CUST102885,2023-08-11,24,Male,Surat,Offline,,Footwear,Formal Shoes,Zara,Yellow,7,2,5544,1,Independence Day Sale,0,,0,Yes,Net Banking,3,Not Returned,2,Fortnightly
+TXN504686,CUST101564,2024-08-24,41,Female,Nagpur,Online,Amazon,Footwear,Slippers,US Polo,Navy,10,1,1642,27,,0,Standard,5,No,UPI,2,Returned,2,Monthly
+TXN508287,CUST102672,2023-03-07,53,Female,Hyderabad,Online,Shein,Accessories,Socks,HRX,Blue,Free Size,1,99,12,Holi Sale,0,Standard,4,Yes,UPI,3,Not Returned,0,Rarely
+TXN505140,CUST101686,2024-05-07,35,Female,Bangalore,Online,Ajio,Clothing,Shirt,Max,Beige,S,1,261,28,,199,Standard,7,No,UPI,4,Not Returned,5,Fortnightly
+TXN505187,CUST101699,2024-09-30,58,Male,Pune,Online,Amazon,Accessories,Cap,Max,Grey,Free Size,1,330,35,,0,Express,4,Yes,Cash on Delivery,5,Not Returned,0,Quarterly
+TXN507133,CUST102339,2023-05-25,21,Male,Mumbai,Offline,,Clothing,Shorts,Puma,Beige,XL,1,2043,68,,0,,0,No,UPI,5,Not Returned,0,Fortnightly
+TXN501261,CUST100383,2024-10-29,28,Male,Jaipur,Online,Meesho,Footwear,Slippers,Bata,Yellow,8,1,1090,15,Diwali Sale,0,Standard,8,Yes,Credit Card,4,Not Returned,8,Weekly
+TXN502498,CUST100801,2023-03-06,30,Female,Delhi,Online,Myntra,Footwear,Running Shoes,Puma,Brown,11,1,1511,14,Holi Sale,0,Express,3,Yes,EMI,5,Not Returned,0,Fortnightly
+TXN506380,CUST102099,2024-01-24,28,Male,Bhubaneswar,Online,Myntra,Footwear,Boots,H&M,Grey,10,1,1848,15,Republic Day Sale,0,Standard,4,Yes,UPI,4,Not Returned,7,Weekly
+TXN507850,CUST102546,2023-10-14,51,Male,Hyderabad,Online,Amazon,Footwear,Running Shoes,H&M,Green,10,3,6610,12,Big Billion Days,0,Standard,7,No,UPI,5,Not Returned,0,Quarterly
+TXN505661,CUST101840,2024-03-04,35,Male,Delhi,Online,Shein,Clothing,Jacket,Puma,Beige,S,3,6900,69,,0,Standard,5,No,UPI,5,Not Returned,1,Fortnightly
+TXN505846,CUST101907,2023-08-22,24,Female,Kolkata,Online,Ajio,Footwear,Sneakers,Campus,Blue,9,1,800,55,,0,Standard,7,No,UPI,4,Not Returned,2,Fortnightly
+TXN505820,CUST101893,2023-09-06,47,Female,Indore,Online,Flipkart,Footwear,Formal Shoes,Max,Pink,6,1,940,68,,0,Standard,4,No,UPI,3,Not Returned,2,Fortnightly
+TXN506188,CUST102043,2023-08-14,49,Male,Hyderabad,Online,Amazon,Clothing,Hoodie,Levis,White,M,1,1640,2,Independence Day Sale,79,Standard,7,No,UPI,3,Not Returned,0,Monthly
+TXN506648,CUST102191,2024-10-25,35,Male,Bangalore,Online,Flipkart,Clothing,Shirt,HRX,Beige,XL,1,333,36,,0,Standard,5,Yes,UPI,4,Returned,5,Fortnightly
+TXN503656,CUST101171,2024-08-01,44,Female,Delhi,Online,Flipkart,Footwear,Sneakers,HRX,Yellow,8,3,14933,42,,0,Express,4,No,Wallet,5,Not Returned,0,Rarely
+TXN506764,CUST102215,2024-07-01,34,Male,Bhubaneswar,Offline,,Clothing,Shorts,Max,Black,XL,1,624,62,,0,,0,No,Credit Card,5,Not Returned,1,Fortnightly
+TXN501131,CUST100342,2024-08-11,44,Male,Hyderabad,Online,Myntra,Clothing,Jeans,Levis,White,S,1,442,9,Independence Day Sale,149,Standard,4,No,UPI,4,Not Returned,2,Monthly
+TXN503264,CUST101044,2024-11-06,47,Male,Kolkata,Offline,,Accessories,Cap,HRX,Black,Free Size,2,568,59,,0,,0,Yes,Credit Card,3,Not Returned,1,Quarterly
+TXN507353,CUST102401,2023-03-13,41,Male,Hyderabad,Online,Meesho,Accessories,Wallet,HRX,Beige,,1,300,40,,79,Standard,5,Yes,UPI,3,Returned,0,Monthly
+TXN504296,CUST101414,2023-08-22,42,Male,Bangalore,Online,Amazon,Accessories,Wallet,Levis,Navy,,1,1840,44,,0,Express,4,No,UPI,4,Not Returned,0,Quarterly
+TXN502169,CUST100707,2023-10-12,42,Male,Chennai,Online,Myntra,Clothing,Jacket,H&M,Red,XL,2,770,11,Big Billion Days,0,Express,4,Yes,Net Banking,3,Not Returned,0,Rarely
+TXN509772,CUST103120,2024-11-04,44,Male,Ahmedabad,Offline,,Clothing,Trousers,Levis,Yellow,M,4,6003,4,Diwali Sale,0,,0,No,UPI,5,Not Returned,3,Monthly
+TXN509849,CUST103148,2024-08-06,59,Female,Hyderabad,Online,Shein,Clothing,Saree,Puma,Blue,XS,1,2093,48,,0,Standard,8,Yes,UPI,5,Not Returned,2,Fortnightly
+TXN500461,CUST100113,2024-07-09,37,Female,Patna,Offline,,Accessories,Wallet,H&M,Brown,,1,963,63,,0,,0,No,Cash on Delivery,4,Not Returned,3,Fortnightly
+TXN503556,CUST101137,2024-06-12,33,Female,Chennai,Online,Amazon,Footwear,Boots,Bata,Grey,9,1,1861,20,,0,Standard,6,No,UPI,5,Not Returned,3,Monthly

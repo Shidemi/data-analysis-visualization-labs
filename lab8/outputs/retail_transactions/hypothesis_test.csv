@@ -1,0 +1,5 @@
+scope,x,y,n_pairs,rho,p,reject_h0
+sample,Delivery Time (Days),Review Rating,100,-0.281333281460602,0.004575836341915775,True
+full,Delivery Time (Days),Review Rating,10000,-0.26255690537289267,2.573707643061885e-157,True
+holdout_customers,Delivery Time (Days),Review Rating,9366,-0.2634706762339338,1.6096643945776296e-148,True
+one_row_per_customer,Delivery Time (Days),Review Rating,2581,-0.2881594965842677,1.5418310087228923e-50,True

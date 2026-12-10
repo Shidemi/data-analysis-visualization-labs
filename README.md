@@ -9,6 +9,7 @@
 | 5 | Ансамблевые методы классификации | Google Colab | Credit Approval, Dry Bean (повторно из ЛР № 4 по заданию) |
 | 6 | Методы автоматической кластеризации данных | Google Colab | Seeds, Wholesale Customers |
 | 7 | Методы снижения размерности данных | Google Colab | Digits, Breast Cancer Wisconsin (Diagnostic) |
+| 8 | Использование LLM для аналитики табличных данных | Anaconda Jupyter Notebook | Customer Shopping Trends, Customer Shopping Behavior |
 
 ## Лабораторная работа 1
 
@@ -134,5 +135,27 @@ python -m streamlit run lab3/app.py
 - [Отчёт для защиты](lab7/report.docx) содержит ход работы, графики и фактические результаты.
 
 В Colab выберите **Среда выполнения → Выполнить все**. Блокнот работает на CPU, устанавливает `umap-learn` и сохраняет `lab7/lab7_results.zip`, который можно скачать из панели **Файлы**. Выводы и графики в репозитории сохранены после локального прогона ноутбука в Jupyter.
+
+## Лабораторная работа 8
+
+- [Блокнот Anaconda](lab8/lab8_anaconda.ipynb) содержит анализ двух таблиц, запросы к LLM, программную реализацию признаков, оценку предложений и проверку гипотез.
+- [Отчёт для защиты](lab8/report.docx) описывает ход работы, результаты тестов и проверку чисел в отчётах модели.
+- [Источники и CSV](lab8/data) содержат сведения о Customer Shopping Trends и Customer Shopping Behavior.
+- [Результаты](lab8/outputs) содержат статистики, JSON-метрики, входы и ответы API, экспертные оценки и тесты. Отдельно доступны Markdown-отчёты по [Customer Shopping Trends](lab8/outputs/shopping_trends/management_report.md) и [Customer Shopping Behavior](lab8/outputs/retail_transactions/management_report.md). [Графики](lab8/figures) включают матрицы Пирсона и проверки связей на полных таблицах.
+
+Сохранённые ответы получены от **Ministral 3 3B Instruct** через локальный HTTP API MLX. В Customer Shopping Trends связь чека с оценкой не достигла уровня значимости 0,05 (ρ = 0,0304, p = 0,0578). В Customer Shopping Behavior более долгой доставке сопутствовали более низкие оценки (ρ = −0,2626, p < 0,001, n = 10 000). Связь сохранилась при проверке по одной транзакции на клиента.
+
+### Запуск в Anaconda
+
+```bash
+conda activate lab1_terminal
+cd lab8
+python -m pip install -r requirements.txt
+jupyter notebook
+```
+
+Откройте `lab8_anaconda.ipynb` с ядром **Python (lab1_terminal)** и выполните все ячейки. Блокнот загружает CSV Customer Shopping Trends с Kaggle через `curl` при первом запуске. Для неизменённых запросов можно использовать сохранённые ответы модели.
+
+Для новых ответов запустите Jupyter из процесса с переменной `OPENROUTER_API_KEY` или `MISTRAL_API_KEY`. Провайдера можно явно выбрать через `LAB8_PROVIDER=openrouter` или `LAB8_PROVIDER=mistral`. Если нужны заданная модель или другой доступный тариф, укажите её идентификатор через `LAB8_MODEL`. В API передаются схема без идентификаторов, матрица корреляций и агрегированные метрики. Для локального HTTP-вызова код принимает `LAB8_PROVIDER=local_mistral`, адрес `LAB8_LOCAL_URL` (например, `http://127.0.0.1:8763/v1`) и название модели `LAB8_MODEL`. [Версия локальных весов](https://huggingface.co/vinci00/ministral-3-mlx-4bit/tree/c2e618c35ee77d6d03102942ac845fa48bdb384e). Облачные вызовы описаны в документации [OpenRouter](https://openrouter.ai/docs/api/api-reference/chat/send-chat-completion-request) и [Mistral AI](https://docs.mistral.ai/api/endpoint/chat).
 
 [Условия курса](AGENTS.md).

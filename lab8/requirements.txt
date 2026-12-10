@@ -1,0 +1,7 @@
+ipykernel
+notebook
+matplotlib
+numpy
+pandas>=2.2,<4
+requests
+scipy

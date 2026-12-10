@@ -1,0 +1,99 @@
+{
+  "prompt": "Интерпретируй матрицу Пирсона для разведочной выборки.\nВыбери одну наиболее обоснованную проверяемую гипотезу о монотонной связи\nс оценкой на полной таблице. x должен быть точным именем из allowed_x,\ny — точным значением y_required. Для проверки используется двусторонний тест\nСпирмена (H0: rho = 0). Если связи слабые, скажи об этом. Предложи возможное\nбизнес-объяснение и ограничение интерпретации. Избегай причинных утверждений и\nне выдумывай значимость. Ответ только JSON-объект:\n{\"x\":\"столбец\",\"y\":\"столбец\",\"hypothesis\":\"гипотеза\",\"business_reason\":\"объяснение\",\n\"limitation\":\"ограничение\"}.",
+  "payload": {
+    "dataset": "retail_transactions",
+    "sample_size": 100,
+    "pearson_r": {
+      "Age": {
+        "Age": 1.0,
+        "Quantity": 0.1371,
+        "Purchase Amount (₹)": -0.0534,
+        "Discount (%)": -0.0256,
+        "Shipping Charge (₹)": 0.0774,
+        "Delivery Time (Days)": 0.0515,
+        "Review Rating": -0.0972,
+        "Previous Purchases": -0.213
+      },
+      "Quantity": {
+        "Age": 0.1371,
+        "Quantity": 1.0,
+        "Purchase Amount (₹)": 0.3904,
+        "Discount (%)": -0.115,
+        "Shipping Charge (₹)": -0.0803,
+        "Delivery Time (Days)": -0.0492,
+        "Review Rating": -0.0947,
+        "Previous Purchases": 0.0508
+      },
+      "Purchase Amount (₹)": {
+        "Age": -0.0534,
+        "Quantity": 0.3904,
+        "Purchase Amount (₹)": 1.0,
+        "Discount (%)": 0.2035,
+        "Shipping Charge (₹)": -0.1629,
+        "Delivery Time (Days)": 0.0831,
+        "Review Rating": 0.158,
+        "Previous Purchases": 0.0128
+      },
+      "Discount (%)": {
+        "Age": -0.0256,
+        "Quantity": -0.115,
+        "Purchase Amount (₹)": 0.2035,
+        "Discount (%)": 1.0,
+        "Shipping Charge (₹)": -0.1872,
+        "Delivery Time (Days)": -0.1436,
+        "Review Rating": 0.121,
+        "Previous Purchases": 0.1124
+      },
+      "Shipping Charge (₹)": {
+        "Age": 0.0774,
+        "Quantity": -0.0803,
+        "Purchase Amount (₹)": -0.1629,
+        "Discount (%)": -0.1872,
+        "Shipping Charge (₹)": 1.0,
+        "Delivery Time (Days)": 0.2429,
+        "Review Rating": -0.0359,
+        "Previous Purchases": -0.1292
+      },
+      "Delivery Time (Days)": {
+        "Age": 0.0515,
+        "Quantity": -0.0492,
+        "Purchase Amount (₹)": 0.0831,
+        "Discount (%)": -0.1436,
+        "Shipping Charge (₹)": 0.2429,
+        "Delivery Time (Days)": 1.0,
+        "Review Rating": -0.2868,
+        "Previous Purchases": -0.0444
+      },
+      "Review Rating": {
+        "Age": -0.0972,
+        "Quantity": -0.0947,
+        "Purchase Amount (₹)": 0.158,
+        "Discount (%)": 0.121,
+        "Shipping Charge (₹)": -0.0359,
+        "Delivery Time (Days)": -0.2868,
+        "Review Rating": 1.0,
+        "Previous Purchases": -0.0462
+      },
+      "Previous Purchases": {
+        "Age": -0.213,
+        "Quantity": 0.0508,
+        "Purchase Amount (₹)": 0.0128,
+        "Discount (%)": 0.1124,
+        "Shipping Charge (₹)": -0.1292,
+        "Delivery Time (Days)": -0.0444,
+        "Review Rating": -0.0462,
+        "Previous Purchases": 1.0
+      }
+    },
+    "y_required": "Review Rating",
+    "allowed_x": [
+      "Age",
+      "Quantity",
+      "Purchase Amount (₹)",
+      "Discount (%)",
+      "Shipping Charge (₹)",
+      "Delivery Time (Days)",
+      "Previous Purchases"
+    ]
+  }
+}

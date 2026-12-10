@@ -1,0 +1,39 @@
+{
+  "prompt": "Интерпретируй матрицу Пирсона для разведочной выборки.\nВыбери одну наиболее обоснованную проверяемую гипотезу о монотонной связи\nс оценкой на полной таблице. x должен быть точным именем из allowed_x,\ny — точным значением y_required. Для проверки используется двусторонний тест\nСпирмена (H0: rho = 0). Если связи слабые, скажи об этом. Предложи возможное\nбизнес-объяснение и ограничение интерпретации. Избегай причинных утверждений и\nне выдумывай значимость. Ответ только JSON-объект:\n{\"x\":\"столбец\",\"y\":\"столбец\",\"hypothesis\":\"гипотеза\",\"business_reason\":\"объяснение\",\n\"limitation\":\"ограничение\"}.",
+  "payload": {
+    "dataset": "shopping_trends",
+    "sample_size": 100,
+    "pearson_r": {
+      "Age": {
+        "Age": 1.0,
+        "Purchase Amount (USD)": -0.0339,
+        "Review Rating": 0.0614,
+        "Previous Purchases": 0.2447
+      },
+      "Purchase Amount (USD)": {
+        "Age": -0.0339,
+        "Purchase Amount (USD)": 1.0,
+        "Review Rating": 0.1303,
+        "Previous Purchases": 0.0787
+      },
+      "Review Rating": {
+        "Age": 0.0614,
+        "Purchase Amount (USD)": 0.1303,
+        "Review Rating": 1.0,
+        "Previous Purchases": 0.0156
+      },
+      "Previous Purchases": {
+        "Age": 0.2447,
+        "Purchase Amount (USD)": 0.0787,
+        "Review Rating": 0.0156,
+        "Previous Purchases": 1.0
+      }
+    },
+    "y_required": "Review Rating",
+    "allowed_x": [
+      "Age",
+      "Purchase Amount (USD)",
+      "Previous Purchases"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+,dtype,full_missing,sample_missing
+Transaction ID,str,0,0
+Customer ID,str,0,0
+Purchase Date,datetime64[us],0,0
+Age,int64,0,0
+Gender,str,0,0
+Location,str,0,0
+Online/Offline,str,0,0
+Online Store,str,2249,24
+Category,str,0,0
+Item Purchased,str,0,0
+Brand,str,0,0
+Color,str,0,0
+Size,str,1035,7
+Quantity,int64,0,0
+Purchase Amount (₹),int64,0,0
+Discount (%),int64,0,0
+Festival/Sale,str,6788,66
+Shipping Charge (₹),int64,0,0
+Delivery Speed,str,2249,24
+Delivery Time (Days),int64,0,0
+Subscription Status,str,0,0
+Payment Method,str,0,0
+Review Rating,int64,0,0
+Return Status,str,0,0
+Previous Purchases,int64,0,0
+Frequency of Purchases,str,0,0

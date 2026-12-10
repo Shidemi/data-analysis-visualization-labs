@@ -1,0 +1,5 @@
+scope,x,y,n_pairs,rho,p,reject_h0
+sample,Purchase Amount (USD),Review Rating,100,0.12612779516217534,0.21114583042546128,False
+full,Purchase Amount (USD),Review Rating,3900,0.030379564266363384,0.057823603783096526,False
+holdout_customers,Purchase Amount (USD),Review Rating,3800,0.02786853450382935,0.08585130433114106,False
+one_row_per_customer,Purchase Amount (USD),Review Rating,3900,0.030379564266363384,0.057823603783096526,False

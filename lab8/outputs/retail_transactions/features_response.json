@@ -1,0 +1,16 @@
+{
+  "provider": "local_mistral",
+  "requested_model": "Ministral-3-3B-Instruct-2512-4bit",
+  "actual_model": "Ministral-3-3B-Instruct-2512-4bit",
+  "response_id": "chatcmpl-5d1da4a4-a3c8-49b1-ab0c-6cdd03e38b8d",
+  "usage": {
+    "prompt_tokens": 1081,
+    "completion_tokens": 271,
+    "total_tokens": 1352,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "input_sha256": "a0bfbb52d232429ce39c43fd35066382d4c7e1376c9a2110af5f5d4b3f83dc8e",
+  "content": "```json\n{\n  \"ideas\": [\n    {\n      \"id\": \"category_purchase_frequency\",\n      \"name\": \"Частота покупок по категории\",\n      \"columns\": [\"Category\", \"Frequency of Purchases\"],\n      \"formula\": \"Покупки в категории за последний период\",\n      \"business_reason\": \"Определяет, какие категории популярны у клиентов по времени\"\n    },\n    {\n      \"id\": \"discounted_amount_ratio\",\n      \"name\": \"Сумма покупки с учетом скидки\",\n      \"columns\": [\"Purchase Amount (₹)\", \"Discount (%)\"],\n      \"formula\": \"₹Purchase Amount × (1 - Discount/100)\",\n      \"business_reason\": \"Показывает реальную стоимость покупки после скидки\"\n    },\n    {\n      \"id\": \"brand_average_rating\",\n      \"name\": \"Средняя оценка по бренду\",\n      \"columns\": [\"Brand\", \"Review Rating\"],\n      \"formula\": \"Среднее значение оценок для каждого бренда\",\n      \"business_reason\": \"Оценивает качество бренда по отзывам покупателей\"\n    }\n  ]\n}\n```"
+}

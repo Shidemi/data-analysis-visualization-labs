@@ -1,0 +1,27 @@
+,count,unique,top,freq,mean,min,25%,50%,75%,max,std
+Transaction ID,100,100,TXN502202,1,,,,,,,
+Customer ID,100,98,CUST100284,2,,,,,,,
+Purchase Date,100,,,,2024-01-03 22:04:48,2023-01-04 00:00:00,2023-07-28 00:00:00,2023-12-28 00:00:00,2024-08-02 06:00:00,2024-12-28 00:00:00,
+Age,100.0,,,,39.23,18.0,30.0,39.0,50.0,59.0,12.088775159150114
+Gender,100,2,Male,61,,,,,,,
+Location,100,19,Mumbai,13,,,,,,,
+Online/Offline,100,2,Online,76,,,,,,,
+Online Store,76,6,Myntra,22,,,,,,,
+Category,100,3,Clothing,45,,,,,,,
+Item Purchased,100,23,Running Shoes,9,,,,,,,
+Brand,100,13,H&M,13,,,,,,,
+Color,100,11,Beige,15,,,,,,,
+Size,93,13,S,14,,,,,,,
+Quantity,100.0,,,,1.45,1.0,1.0,1.0,2.0,4.0,0.7961396760860395
+Purchase Amount (₹),100.0,,,,1972.34,99.0,563.75,1284.5,2353.25,14933.0,2184.3188070675697
+Discount (%),100.0,,,,35.08,0.0,14.0,37.0,55.0,70.0,22.3591799780969
+Festival/Sale,34,7,Independence Day Sale,9,,,,,,,
+Shipping Charge (₹),100.0,,,,27.06,0.0,0.0,0.0,0.0,199.0,54.79434830400491
+Delivery Speed,76,3,Standard,51,,,,,,,
+Delivery Time (Days),100.0,,,,3.75,0.0,1.0,4.0,6.0,8.0,2.7720648322763726
+Subscription Status,100,2,No,62,,,,,,,
+Payment Method,100,7,UPI,45,,,,,,,
+Review Rating,100.0,,,,4.1,2.0,4.0,4.0,5.0,5.0,0.8703882797784891
+Return Status,100,2,Not Returned,86,,,,,,,
+Previous Purchases,100.0,,,,3.18,0.0,0.0,2.0,4.25,27.0,4.47299416137298
+Frequency of Purchases,100,5,Fortnightly,31,,,,,,,

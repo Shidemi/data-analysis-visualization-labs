@@ -1,0 +1,44 @@
+{
+  "sample_size": 100,
+  "currency": "INR",
+  "mean_purchase_amount": 1972.34,
+  "mean_rating_by_category": [
+    {
+      "category": "Accessories",
+      "mean_rating": 3.85,
+      "ratings_count": 20
+    },
+    {
+      "category": "Clothing",
+      "mean_rating": 4.289,
+      "ratings_count": 45
+    },
+    {
+      "category": "Footwear",
+      "mean_rating": 4.0,
+      "ratings_count": 35
+    }
+  ],
+  "top_products_unit": "единицы товара",
+  "top_3_products": [
+    {
+      "product": "Running Shoes",
+      "count": 14
+    },
+    {
+      "product": "Jacket",
+      "count": 12
+    },
+    {
+      "product": "Dress",
+      "count": 10
+    }
+  ],
+  "missing_values_total": 121,
+  "missing_values_by_column": {
+    "Online Store": 24,
+    "Size": 7,
+    "Festival/Sale": 66,
+    "Delivery Speed": 24
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "sample_size": 100,
+  "currency": "USD",
+  "mean_purchase_amount": 58.67,
+  "mean_rating_by_category": [
+    {
+      "category": "Accessories",
+      "mean_rating": 3.679,
+      "ratings_count": 28
+    },
+    {
+      "category": "Clothing",
+      "mean_rating": 3.741,
+      "ratings_count": 51
+    },
+    {
+      "category": "Footwear",
+      "mean_rating": 4.021,
+      "ratings_count": 14
+    },
+    {
+      "category": "Outerwear",
+      "mean_rating": 4.057,
+      "ratings_count": 7
+    }
+  ],
+  "top_products_unit": "строки покупок",
+  "top_3_products": [
+    {
+      "product": "Hoodie",
+      "count": 7
+    },
+    {
+      "product": "Pants",
+      "count": 7
+    },
+    {
+      "product": "Shirt",
+      "count": 7
+    }
+  ],
+  "missing_values_total": 0,
+  "missing_values_by_column": {}
+}

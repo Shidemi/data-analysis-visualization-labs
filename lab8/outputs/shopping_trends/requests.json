@@ -1,0 +1,220 @@
+{
+  "features": {
+    "prompt": "Предложи 3 новых признака для анализа покупок, опираясь на схему.\nВыбери три разных id из feature_operations. Для каждого скопируй его массив columns\nкак есть. Дополнительные поля, комбинации полей и производные выражения запрещены\nв columns. Формула и бизнес-смысл — по одной короткой фразе без внутренних кавычек.\nОтвет только JSON-объект, без разметки и комментариев:\n{\"ideas\":[{\"id\":\"id операции\",\"name\":\"название\",\"columns\":[\"столбец\"],\n\"formula\":\"формула\",\"business_reason\":\"зачем нужен признак\"}]}.",
+    "payload": {
+      "dataset": "shopping_trends",
+      "sample_size": 100,
+      "schema": [
+        {
+          "column": "Age",
+          "dtype": "int64"
+        },
+        {
+          "column": "Gender",
+          "dtype": "string"
+        },
+        {
+          "column": "Item Purchased",
+          "dtype": "string"
+        },
+        {
+          "column": "Category",
+          "dtype": "string"
+        },
+        {
+          "column": "Purchase Amount (USD)",
+          "dtype": "int64"
+        },
+        {
+          "column": "Location",
+          "dtype": "string"
+        },
+        {
+          "column": "Size",
+          "dtype": "string"
+        },
+        {
+          "column": "Color",
+          "dtype": "string"
+        },
+        {
+          "column": "Season",
+          "dtype": "string"
+        },
+        {
+          "column": "Review Rating",
+          "dtype": "float64"
+        },
+        {
+          "column": "Subscription Status",
+          "dtype": "string"
+        },
+        {
+          "column": "Shipping Type",
+          "dtype": "string"
+        },
+        {
+          "column": "Discount Applied",
+          "dtype": "string"
+        },
+        {
+          "column": "Promo Code Used",
+          "dtype": "string"
+        },
+        {
+          "column": "Previous Purchases",
+          "dtype": "int64"
+        },
+        {
+          "column": "Payment Method",
+          "dtype": "string"
+        },
+        {
+          "column": "Frequency of Purchases",
+          "dtype": "string"
+        }
+      ],
+      "feature_operations": [
+        {
+          "id": "category_avg_amount",
+          "meaning": "Средний чек категории",
+          "columns": [
+            "Category",
+            "Purchase Amount (USD)"
+          ]
+        },
+        {
+          "id": "category_amount_ratio",
+          "meaning": "Чек / средний чек категории",
+          "columns": [
+            "Category",
+            "Purchase Amount (USD)"
+          ]
+        },
+        {
+          "id": "age_band",
+          "meaning": "Возрастная группа",
+          "columns": [
+            "Age"
+          ]
+        },
+        {
+          "id": "repeat_buyer",
+          "meaning": "Была предыдущая покупка",
+          "columns": [
+            "Previous Purchases"
+          ]
+        },
+        {
+          "id": "high_rating",
+          "meaning": "Оценка не ниже 4",
+          "columns": [
+            "Review Rating"
+          ]
+        }
+      ],
+      "amount_column": "Purchase Amount (USD)",
+      "currency": "USD"
+    }
+  },
+  "hypothesis": {
+    "prompt": "Интерпретируй матрицу Пирсона для разведочной выборки.\nВыбери одну наиболее обоснованную проверяемую гипотезу о монотонной связи\nс оценкой на полной таблице. Начни с первой строки rating_pairs, отсортированных\nпо модулю r, и скопируй из неё x и pearson_r без повторного вычисления.\ny — точное значение y_required. Для проверки используется двусторонний тест\nСпирмена (H0: rho = 0). Кратко предложи возможное бизнес-объяснение и ограничение.\nВ тексте не указывай числовых коэффициентов, p-значений, значимости или причинности.\nОтвет только JSON-объект:\n{\"x\":\"столбец\",\"y\":\"столбец\",\"pearson_r\":0.0,\"hypothesis\":\"гипотеза\",\n\"business_reason\":\"объяснение\",\"limitation\":\"ограничение\"}.\nКандидат с наибольшим |r|: x=Purchase Amount (USD), y=Review Rating, pearson_r=0.1303. Сформулируй бизнес-гипотезу для этих двух полей.",
+    "payload": {
+      "dataset": "shopping_trends",
+      "sample_size": 100,
+      "pearson_r": {
+        "Age": {
+          "Age": 1.0,
+          "Purchase Amount (USD)": -0.0339,
+          "Review Rating": 0.0614,
+          "Previous Purchases": 0.2447
+        },
+        "Purchase Amount (USD)": {
+          "Age": -0.0339,
+          "Purchase Amount (USD)": 1.0,
+          "Review Rating": 0.1303,
+          "Previous Purchases": 0.0787
+        },
+        "Review Rating": {
+          "Age": 0.0614,
+          "Purchase Amount (USD)": 0.1303,
+          "Review Rating": 1.0,
+          "Previous Purchases": 0.0156
+        },
+        "Previous Purchases": {
+          "Age": 0.2447,
+          "Purchase Amount (USD)": 0.0787,
+          "Review Rating": 0.0156,
+          "Previous Purchases": 1.0
+        }
+      },
+      "rating_pairs": [
+        {
+          "x": "Purchase Amount (USD)",
+          "pearson_r": 0.1303
+        },
+        {
+          "x": "Age",
+          "pearson_r": 0.0614
+        },
+        {
+          "x": "Previous Purchases",
+          "pearson_r": 0.0156
+        }
+      ],
+      "y_required": "Review Rating",
+      "allowed_x": [
+        "Purchase Amount (USD)",
+        "Age",
+        "Previous Purchases"
+      ]
+    }
+  },
+  "report": {
+    "prompt": "Напиши короткий отчёт для руководителя на русском в Markdown.\nСразу начни с заголовка. Размер выборки — число строк покупок, не число клиентов.\nПервый пункт запиши как «Средний чек: <mean_purchase_amount> <currency>».\nНе вычисляй общую сумму покупок. Скопируй средние оценки всех категорий с числом\nоценок и ровно три указанных товара в исходном порядке с количеством и исходной единицей,\nобщее число пропусков. Названия и цифры скопируй буквально, включая все знаки\nпосле точки, без округления. Одна строка на категорию или товар.\nИспользуй списки и короткое замечание о границах анализа. Без блока кода.",
+    "payload": {
+      "sample_size": 100,
+      "currency": "USD",
+      "mean_purchase_amount": 58.67,
+      "mean_rating_by_category": [
+        {
+          "category": "Accessories",
+          "mean_rating": 3.679,
+          "ratings_count": 28
+        },
+        {
+          "category": "Clothing",
+          "mean_rating": 3.741,
+          "ratings_count": 51
+        },
+        {
+          "category": "Footwear",
+          "mean_rating": 4.021,
+          "ratings_count": 14
+        },
+        {
+          "category": "Outerwear",
+          "mean_rating": 4.057,
+          "ratings_count": 7
+        }
+      ],
+      "top_products_unit": "строки покупок",
+      "top_3_products": [
+        {
+          "product": "Hoodie",
+          "count": 7
+        },
+        {
+          "product": "Pants",
+          "count": 7
+        },
+        {
+          "product": "Shirt",
+          "count": 7
+        }
+      ],
+      "missing_values_total": 0,
+      "missing_values_by_column": {}
+    }
+  }
+}

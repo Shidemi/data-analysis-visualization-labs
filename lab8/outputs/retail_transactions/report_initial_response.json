@@ -1,0 +1,16 @@
+{
+  "provider": "local_mistral",
+  "requested_model": "Ministral-3-3B-Instruct-2512-4bit",
+  "actual_model": "Ministral-3-3B-Instruct-2512-4bit",
+  "response_id": "chatcmpl-f8119db2-17af-4314-b6b6-b7d07e1ad31e",
+  "usage": {
+    "prompt_tokens": 479,
+    "completion_tokens": 244,
+    "total_tokens": 723,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "input_sha256": "ccd97923815d41ad2a7f34d961dc22384138fc92fdb8c8f3fc8014a78c5cc14e",
+  "content": "```markdown\n# Анализ розничных данных выборки из 100 покупателей\n\n### Основные показатели\n- **Средний чек**: 1972.34 INR\n- **Средние оценки категорий**:\n  - *Accessories*: 3.85 (20 оценок)\n  - *Clothing*: 4.29 (45 оценок)\n  - *Footwear*: 4.00 (35 оценок)\n\n### Топовые продукты (по количеству единиц)\n1. Running Shoes – 14 единиц\n2. Jacket – 12 единиц\n3. Dress – 10 единиц\n\n### Общее количество пропусков: 121\n*(Распределение по столбцам: Online Store – 24, Size – 7, Festival/Sale – 66, Delivery Speed – 24)*\n\n---\n**Замечание**: Данный анализ охватывает только указанную выборку и не учитывает данные за пределами переданных категорий и товаров.\n```"
+}

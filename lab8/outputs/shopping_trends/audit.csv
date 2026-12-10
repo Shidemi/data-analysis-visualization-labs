@@ -1,0 +1,19 @@
+,dtype,full_missing,sample_missing
+Customer ID,int64,0,0
+Age,int64,0,0
+Gender,str,0,0
+Item Purchased,str,0,0
+Category,str,0,0
+Purchase Amount (USD),int64,0,0
+Location,str,0,0
+Size,str,0,0
+Color,str,0,0
+Season,str,0,0
+Review Rating,float64,0,0
+Subscription Status,str,0,0
+Shipping Type,str,0,0
+Discount Applied,str,0,0
+Promo Code Used,str,0,0
+Previous Purchases,int64,0,0
+Payment Method,str,0,0
+Frequency of Purchases,str,0,0

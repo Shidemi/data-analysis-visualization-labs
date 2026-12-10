@@ -1,0 +1,346 @@
+{
+  "features": {
+    "prompt": "Предложи 3 новых признака для анализа покупок, опираясь на схему.\nВыбери три разных id из feature_operations. Для каждого скопируй его массив columns\nкак есть. Дополнительные поля, комбинации полей и производные выражения запрещены\nв columns. Формула и бизнес-смысл — по одной короткой фразе без внутренних кавычек.\nОтвет только JSON-объект, без разметки и комментариев:\n{\"ideas\":[{\"id\":\"id операции\",\"name\":\"название\",\"columns\":[\"столбец\"],\n\"formula\":\"формула\",\"business_reason\":\"зачем нужен признак\"}]}.",
+    "payload": {
+      "dataset": "retail_transactions",
+      "sample_size": 100,
+      "schema": [
+        {
+          "column": "Purchase Date",
+          "dtype": "datetime64[us]"
+        },
+        {
+          "column": "Age",
+          "dtype": "int64"
+        },
+        {
+          "column": "Gender",
+          "dtype": "string"
+        },
+        {
+          "column": "Location",
+          "dtype": "string"
+        },
+        {
+          "column": "Online/Offline",
+          "dtype": "string"
+        },
+        {
+          "column": "Online Store",
+          "dtype": "string"
+        },
+        {
+          "column": "Category",
+          "dtype": "string"
+        },
+        {
+          "column": "Item Purchased",
+          "dtype": "string"
+        },
+        {
+          "column": "Brand",
+          "dtype": "string"
+        },
+        {
+          "column": "Color",
+          "dtype": "string"
+        },
+        {
+          "column": "Size",
+          "dtype": "string"
+        },
+        {
+          "column": "Quantity",
+          "dtype": "int64"
+        },
+        {
+          "column": "Purchase Amount (₹)",
+          "dtype": "int64"
+        },
+        {
+          "column": "Discount (%)",
+          "dtype": "int64"
+        },
+        {
+          "column": "Festival/Sale",
+          "dtype": "string"
+        },
+        {
+          "column": "Shipping Charge (₹)",
+          "dtype": "int64"
+        },
+        {
+          "column": "Delivery Speed",
+          "dtype": "string"
+        },
+        {
+          "column": "Delivery Time (Days)",
+          "dtype": "int64"
+        },
+        {
+          "column": "Subscription Status",
+          "dtype": "string"
+        },
+        {
+          "column": "Payment Method",
+          "dtype": "string"
+        },
+        {
+          "column": "Review Rating",
+          "dtype": "int64"
+        },
+        {
+          "column": "Return Status",
+          "dtype": "string"
+        },
+        {
+          "column": "Previous Purchases",
+          "dtype": "int64"
+        },
+        {
+          "column": "Frequency of Purchases",
+          "dtype": "string"
+        }
+      ],
+      "feature_operations": [
+        {
+          "id": "category_avg_amount",
+          "meaning": "Средний чек категории",
+          "columns": [
+            "Category",
+            "Purchase Amount (₹)"
+          ]
+        },
+        {
+          "id": "category_amount_ratio",
+          "meaning": "Чек / средний чек категории",
+          "columns": [
+            "Category",
+            "Purchase Amount (₹)"
+          ]
+        },
+        {
+          "id": "age_band",
+          "meaning": "Возрастная группа",
+          "columns": [
+            "Age"
+          ]
+        },
+        {
+          "id": "repeat_buyer",
+          "meaning": "Была предыдущая покупка",
+          "columns": [
+            "Previous Purchases"
+          ]
+        },
+        {
+          "id": "high_rating",
+          "meaning": "Оценка не ниже 4",
+          "columns": [
+            "Review Rating"
+          ]
+        },
+        {
+          "id": "is_weekend",
+          "meaning": "Покупка в выходной",
+          "columns": [
+            "Purchase Date"
+          ]
+        },
+        {
+          "id": "purchase_month",
+          "meaning": "Месяц покупки",
+          "columns": [
+            "Purchase Date"
+          ]
+        },
+        {
+          "id": "amount_per_unit",
+          "meaning": "Сумма покупки / количество",
+          "columns": [
+            "Purchase Amount (₹)",
+            "Quantity"
+          ]
+        }
+      ],
+      "amount_column": "Purchase Amount (₹)",
+      "currency": "INR"
+    }
+  },
+  "hypothesis": {
+    "prompt": "Интерпретируй матрицу Пирсона для разведочной выборки.\nВыбери одну наиболее обоснованную проверяемую гипотезу о монотонной связи\nс оценкой на полной таблице. Начни с первой строки rating_pairs, отсортированных\nпо модулю r, и скопируй из неё x и pearson_r без повторного вычисления.\ny — точное значение y_required. Для проверки используется двусторонний тест\nСпирмена (H0: rho = 0). Кратко предложи возможное бизнес-объяснение и ограничение.\nВ тексте не указывай числовых коэффициентов, p-значений, значимости или причинности.\nОтвет только JSON-объект:\n{\"x\":\"столбец\",\"y\":\"столбец\",\"pearson_r\":0.0,\"hypothesis\":\"гипотеза\",\n\"business_reason\":\"объяснение\",\"limitation\":\"ограничение\"}.\nКандидат с наибольшим |r|: x=Delivery Time (Days), y=Review Rating, pearson_r=-0.2868. Сформулируй бизнес-гипотезу для этих двух полей.",
+    "payload": {
+      "dataset": "retail_transactions",
+      "sample_size": 100,
+      "pearson_r": {
+        "Age": {
+          "Age": 1.0,
+          "Quantity": 0.1371,
+          "Purchase Amount (₹)": -0.0534,
+          "Discount (%)": -0.0256,
+          "Shipping Charge (₹)": 0.0774,
+          "Delivery Time (Days)": 0.0515,
+          "Review Rating": -0.0972,
+          "Previous Purchases": -0.213
+        },
+        "Quantity": {
+          "Age": 0.1371,
+          "Quantity": 1.0,
+          "Purchase Amount (₹)": 0.3904,
+          "Discount (%)": -0.115,
+          "Shipping Charge (₹)": -0.0803,
+          "Delivery Time (Days)": -0.0492,
+          "Review Rating": -0.0947,
+          "Previous Purchases": 0.0508
+        },
+        "Purchase Amount (₹)": {
+          "Age": -0.0534,
+          "Quantity": 0.3904,
+          "Purchase Amount (₹)": 1.0,
+          "Discount (%)": 0.2035,
+          "Shipping Charge (₹)": -0.1629,
+          "Delivery Time (Days)": 0.0831,
+          "Review Rating": 0.158,
+          "Previous Purchases": 0.0128
+        },
+        "Discount (%)": {
+          "Age": -0.0256,
+          "Quantity": -0.115,
+          "Purchase Amount (₹)": 0.2035,
+          "Discount (%)": 1.0,
+          "Shipping Charge (₹)": -0.1872,
+          "Delivery Time (Days)": -0.1436,
+          "Review Rating": 0.121,
+          "Previous Purchases": 0.1124
+        },
+        "Shipping Charge (₹)": {
+          "Age": 0.0774,
+          "Quantity": -0.0803,
+          "Purchase Amount (₹)": -0.1629,
+          "Discount (%)": -0.1872,
+          "Shipping Charge (₹)": 1.0,
+          "Delivery Time (Days)": 0.2429,
+          "Review Rating": -0.0359,
+          "Previous Purchases": -0.1292
+        },
+        "Delivery Time (Days)": {
+          "Age": 0.0515,
+          "Quantity": -0.0492,
+          "Purchase Amount (₹)": 0.0831,
+          "Discount (%)": -0.1436,
+          "Shipping Charge (₹)": 0.2429,
+          "Delivery Time (Days)": 1.0,
+          "Review Rating": -0.2868,
+          "Previous Purchases": -0.0444
+        },
+        "Review Rating": {
+          "Age": -0.0972,
+          "Quantity": -0.0947,
+          "Purchase Amount (₹)": 0.158,
+          "Discount (%)": 0.121,
+          "Shipping Charge (₹)": -0.0359,
+          "Delivery Time (Days)": -0.2868,
+          "Review Rating": 1.0,
+          "Previous Purchases": -0.0462
+        },
+        "Previous Purchases": {
+          "Age": -0.213,
+          "Quantity": 0.0508,
+          "Purchase Amount (₹)": 0.0128,
+          "Discount (%)": 0.1124,
+          "Shipping Charge (₹)": -0.1292,
+          "Delivery Time (Days)": -0.0444,
+          "Review Rating": -0.0462,
+          "Previous Purchases": 1.0
+        }
+      },
+      "rating_pairs": [
+        {
+          "x": "Delivery Time (Days)",
+          "pearson_r": -0.2868
+        },
+        {
+          "x": "Purchase Amount (₹)",
+          "pearson_r": 0.158
+        },
+        {
+          "x": "Discount (%)",
+          "pearson_r": 0.121
+        },
+        {
+          "x": "Age",
+          "pearson_r": -0.0972
+        },
+        {
+          "x": "Quantity",
+          "pearson_r": -0.0947
+        },
+        {
+          "x": "Previous Purchases",
+          "pearson_r": -0.0462
+        },
+        {
+          "x": "Shipping Charge (₹)",
+          "pearson_r": -0.0359
+        }
+      ],
+      "y_required": "Review Rating",
+      "allowed_x": [
+        "Delivery Time (Days)",
+        "Purchase Amount (₹)",
+        "Discount (%)",
+        "Age",
+        "Quantity",
+        "Previous Purchases",
+        "Shipping Charge (₹)"
+      ]
+    }
+  },
+  "report": {
+    "prompt": "Напиши короткий отчёт для руководителя на русском в Markdown.\nСразу начни с заголовка. Размер выборки — число строк покупок, не число клиентов.\nПервый пункт запиши как «Средний чек: <mean_purchase_amount> <currency>».\nНе вычисляй общую сумму покупок. Скопируй средние оценки всех категорий с числом\nоценок и ровно три указанных товара в исходном порядке с количеством и исходной единицей,\nобщее число пропусков. Названия и цифры скопируй буквально, включая все знаки\nпосле точки, без округления. Одна строка на категорию или товар.\nИспользуй списки и короткое замечание о границах анализа. Без блока кода.",
+    "payload": {
+      "sample_size": 100,
+      "currency": "INR",
+      "mean_purchase_amount": 1972.34,
+      "mean_rating_by_category": [
+        {
+          "category": "Accessories",
+          "mean_rating": 3.85,
+          "ratings_count": 20
+        },
+        {
+          "category": "Clothing",
+          "mean_rating": 4.289,
+          "ratings_count": 45
+        },
+        {
+          "category": "Footwear",
+          "mean_rating": 4.0,
+          "ratings_count": 35
+        }
+      ],
+      "top_products_unit": "единицы товара",
+      "top_3_products": [
+        {
+          "product": "Running Shoes",
+          "count": 14
+        },
+        {
+          "product": "Jacket",
+          "count": 12
+        },
+        {
+          "product": "Dress",
+          "count": 10
+        }
+      ],
+      "missing_values_total": 121,
+      "missing_values_by_column": {
+        "Online Store": 24,
+        "Size": 7,
+        "Festival/Sale": 66,
+        "Delivery Speed": 24
+      }
+    }
+  }
+}
