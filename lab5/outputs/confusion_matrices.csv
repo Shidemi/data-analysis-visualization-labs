@@ -1,0 +1,213 @@
+Набор,Модель,Факт,Прогноз,Количество
+Credit Approval,Random Forest,+,+,52
+Credit Approval,Random Forest,+,-,9
+Credit Approval,Random Forest,-,+,13
+Credit Approval,Random Forest,-,-,64
+Credit Approval,XGBoost,+,+,52
+Credit Approval,XGBoost,+,-,9
+Credit Approval,XGBoost,-,+,14
+Credit Approval,XGBoost,-,-,63
+Credit Approval,LightGBM,+,+,51
+Credit Approval,LightGBM,+,-,10
+Credit Approval,LightGBM,-,+,14
+Credit Approval,LightGBM,-,-,63
+Credit Approval,Stacking,+,+,53
+Credit Approval,Stacking,+,-,8
+Credit Approval,Stacking,-,+,21
+Credit Approval,Stacking,-,-,56
+Dry Bean,Random Forest,BARBUNYA,BARBUNYA,236
+Dry Bean,Random Forest,BARBUNYA,BOMBAY,0
+Dry Bean,Random Forest,BARBUNYA,CALI,18
+Dry Bean,Random Forest,BARBUNYA,DERMASON,0
+Dry Bean,Random Forest,BARBUNYA,HOROZ,1
+Dry Bean,Random Forest,BARBUNYA,SEKER,3
+Dry Bean,Random Forest,BARBUNYA,SIRA,7
+Dry Bean,Random Forest,BOMBAY,BARBUNYA,0
+Dry Bean,Random Forest,BOMBAY,BOMBAY,104
+Dry Bean,Random Forest,BOMBAY,CALI,0
+Dry Bean,Random Forest,BOMBAY,DERMASON,0
+Dry Bean,Random Forest,BOMBAY,HOROZ,0
+Dry Bean,Random Forest,BOMBAY,SEKER,0
+Dry Bean,Random Forest,BOMBAY,SIRA,0
+Dry Bean,Random Forest,CALI,BARBUNYA,11
+Dry Bean,Random Forest,CALI,BOMBAY,0
+Dry Bean,Random Forest,CALI,CALI,305
+Dry Bean,Random Forest,CALI,DERMASON,0
+Dry Bean,Random Forest,CALI,HOROZ,5
+Dry Bean,Random Forest,CALI,SEKER,2
+Dry Bean,Random Forest,CALI,SIRA,3
+Dry Bean,Random Forest,DERMASON,BARBUNYA,0
+Dry Bean,Random Forest,DERMASON,BOMBAY,0
+Dry Bean,Random Forest,DERMASON,CALI,0
+Dry Bean,Random Forest,DERMASON,DERMASON,654
+Dry Bean,Random Forest,DERMASON,HOROZ,0
+Dry Bean,Random Forest,DERMASON,SEKER,11
+Dry Bean,Random Forest,DERMASON,SIRA,44
+Dry Bean,Random Forest,HOROZ,BARBUNYA,1
+Dry Bean,Random Forest,HOROZ,BOMBAY,0
+Dry Bean,Random Forest,HOROZ,CALI,9
+Dry Bean,Random Forest,HOROZ,DERMASON,3
+Dry Bean,Random Forest,HOROZ,HOROZ,350
+Dry Bean,Random Forest,HOROZ,SEKER,0
+Dry Bean,Random Forest,HOROZ,SIRA,9
+Dry Bean,Random Forest,SEKER,BARBUNYA,4
+Dry Bean,Random Forest,SEKER,BOMBAY,0
+Dry Bean,Random Forest,SEKER,CALI,0
+Dry Bean,Random Forest,SEKER,DERMASON,6
+Dry Bean,Random Forest,SEKER,HOROZ,0
+Dry Bean,Random Forest,SEKER,SEKER,389
+Dry Bean,Random Forest,SEKER,SIRA,7
+Dry Bean,Random Forest,SIRA,BARBUNYA,4
+Dry Bean,Random Forest,SIRA,BOMBAY,0
+Dry Bean,Random Forest,SIRA,CALI,0
+Dry Bean,Random Forest,SIRA,DERMASON,55
+Dry Bean,Random Forest,SIRA,HOROZ,7
+Dry Bean,Random Forest,SIRA,SEKER,8
+Dry Bean,Random Forest,SIRA,SIRA,453
+Dry Bean,XGBoost,BARBUNYA,BARBUNYA,238
+Dry Bean,XGBoost,BARBUNYA,BOMBAY,0
+Dry Bean,XGBoost,BARBUNYA,CALI,17
+Dry Bean,XGBoost,BARBUNYA,DERMASON,1
+Dry Bean,XGBoost,BARBUNYA,HOROZ,0
+Dry Bean,XGBoost,BARBUNYA,SEKER,4
+Dry Bean,XGBoost,BARBUNYA,SIRA,5
+Dry Bean,XGBoost,BOMBAY,BARBUNYA,0
+Dry Bean,XGBoost,BOMBAY,BOMBAY,104
+Dry Bean,XGBoost,BOMBAY,CALI,0
+Dry Bean,XGBoost,BOMBAY,DERMASON,0
+Dry Bean,XGBoost,BOMBAY,HOROZ,0
+Dry Bean,XGBoost,BOMBAY,SEKER,0
+Dry Bean,XGBoost,BOMBAY,SIRA,0
+Dry Bean,XGBoost,CALI,BARBUNYA,9
+Dry Bean,XGBoost,CALI,BOMBAY,0
+Dry Bean,XGBoost,CALI,CALI,305
+Dry Bean,XGBoost,CALI,DERMASON,0
+Dry Bean,XGBoost,CALI,HOROZ,7
+Dry Bean,XGBoost,CALI,SEKER,2
+Dry Bean,XGBoost,CALI,SIRA,3
+Dry Bean,XGBoost,DERMASON,BARBUNYA,0
+Dry Bean,XGBoost,DERMASON,BOMBAY,0
+Dry Bean,XGBoost,DERMASON,CALI,0
+Dry Bean,XGBoost,DERMASON,DERMASON,651
+Dry Bean,XGBoost,DERMASON,HOROZ,0
+Dry Bean,XGBoost,DERMASON,SEKER,13
+Dry Bean,XGBoost,DERMASON,SIRA,45
+Dry Bean,XGBoost,HOROZ,BARBUNYA,1
+Dry Bean,XGBoost,HOROZ,BOMBAY,0
+Dry Bean,XGBoost,HOROZ,CALI,9
+Dry Bean,XGBoost,HOROZ,DERMASON,3
+Dry Bean,XGBoost,HOROZ,HOROZ,350
+Dry Bean,XGBoost,HOROZ,SEKER,0
+Dry Bean,XGBoost,HOROZ,SIRA,9
+Dry Bean,XGBoost,SEKER,BARBUNYA,7
+Dry Bean,XGBoost,SEKER,BOMBAY,0
+Dry Bean,XGBoost,SEKER,CALI,0
+Dry Bean,XGBoost,SEKER,DERMASON,6
+Dry Bean,XGBoost,SEKER,HOROZ,0
+Dry Bean,XGBoost,SEKER,SEKER,383
+Dry Bean,XGBoost,SEKER,SIRA,10
+Dry Bean,XGBoost,SIRA,BARBUNYA,2
+Dry Bean,XGBoost,SIRA,BOMBAY,0
+Dry Bean,XGBoost,SIRA,CALI,0
+Dry Bean,XGBoost,SIRA,DERMASON,53
+Dry Bean,XGBoost,SIRA,HOROZ,8
+Dry Bean,XGBoost,SIRA,SEKER,6
+Dry Bean,XGBoost,SIRA,SIRA,458
+Dry Bean,LightGBM,BARBUNYA,BARBUNYA,237
+Dry Bean,LightGBM,BARBUNYA,BOMBAY,0
+Dry Bean,LightGBM,BARBUNYA,CALI,16
+Dry Bean,LightGBM,BARBUNYA,DERMASON,0
+Dry Bean,LightGBM,BARBUNYA,HOROZ,1
+Dry Bean,LightGBM,BARBUNYA,SEKER,3
+Dry Bean,LightGBM,BARBUNYA,SIRA,8
+Dry Bean,LightGBM,BOMBAY,BARBUNYA,0
+Dry Bean,LightGBM,BOMBAY,BOMBAY,104
+Dry Bean,LightGBM,BOMBAY,CALI,0
+Dry Bean,LightGBM,BOMBAY,DERMASON,0
+Dry Bean,LightGBM,BOMBAY,HOROZ,0
+Dry Bean,LightGBM,BOMBAY,SEKER,0
+Dry Bean,LightGBM,BOMBAY,SIRA,0
+Dry Bean,LightGBM,CALI,BARBUNYA,10
+Dry Bean,LightGBM,CALI,BOMBAY,0
+Dry Bean,LightGBM,CALI,CALI,305
+Dry Bean,LightGBM,CALI,DERMASON,0
+Dry Bean,LightGBM,CALI,HOROZ,6
+Dry Bean,LightGBM,CALI,SEKER,2
+Dry Bean,LightGBM,CALI,SIRA,3
+Dry Bean,LightGBM,DERMASON,BARBUNYA,0
+Dry Bean,LightGBM,DERMASON,BOMBAY,0
+Dry Bean,LightGBM,DERMASON,CALI,0
+Dry Bean,LightGBM,DERMASON,DERMASON,656
+Dry Bean,LightGBM,DERMASON,HOROZ,0
+Dry Bean,LightGBM,DERMASON,SEKER,11
+Dry Bean,LightGBM,DERMASON,SIRA,42
+Dry Bean,LightGBM,HOROZ,BARBUNYA,1
+Dry Bean,LightGBM,HOROZ,BOMBAY,0
+Dry Bean,LightGBM,HOROZ,CALI,9
+Dry Bean,LightGBM,HOROZ,DERMASON,4
+Dry Bean,LightGBM,HOROZ,HOROZ,350
+Dry Bean,LightGBM,HOROZ,SEKER,0
+Dry Bean,LightGBM,HOROZ,SIRA,8
+Dry Bean,LightGBM,SEKER,BARBUNYA,6
+Dry Bean,LightGBM,SEKER,BOMBAY,0
+Dry Bean,LightGBM,SEKER,CALI,0
+Dry Bean,LightGBM,SEKER,DERMASON,6
+Dry Bean,LightGBM,SEKER,HOROZ,0
+Dry Bean,LightGBM,SEKER,SEKER,384
+Dry Bean,LightGBM,SEKER,SIRA,10
+Dry Bean,LightGBM,SIRA,BARBUNYA,3
+Dry Bean,LightGBM,SIRA,BOMBAY,0
+Dry Bean,LightGBM,SIRA,CALI,1
+Dry Bean,LightGBM,SIRA,DERMASON,55
+Dry Bean,LightGBM,SIRA,HOROZ,8
+Dry Bean,LightGBM,SIRA,SEKER,6
+Dry Bean,LightGBM,SIRA,SIRA,454
+Dry Bean,Stacking,BARBUNYA,BARBUNYA,241
+Dry Bean,Stacking,BARBUNYA,BOMBAY,0
+Dry Bean,Stacking,BARBUNYA,CALI,15
+Dry Bean,Stacking,BARBUNYA,DERMASON,0
+Dry Bean,Stacking,BARBUNYA,HOROZ,0
+Dry Bean,Stacking,BARBUNYA,SEKER,4
+Dry Bean,Stacking,BARBUNYA,SIRA,5
+Dry Bean,Stacking,BOMBAY,BARBUNYA,0
+Dry Bean,Stacking,BOMBAY,BOMBAY,104
+Dry Bean,Stacking,BOMBAY,CALI,0
+Dry Bean,Stacking,BOMBAY,DERMASON,0
+Dry Bean,Stacking,BOMBAY,HOROZ,0
+Dry Bean,Stacking,BOMBAY,SEKER,0
+Dry Bean,Stacking,BOMBAY,SIRA,0
+Dry Bean,Stacking,CALI,BARBUNYA,10
+Dry Bean,Stacking,CALI,BOMBAY,0
+Dry Bean,Stacking,CALI,CALI,307
+Dry Bean,Stacking,CALI,DERMASON,0
+Dry Bean,Stacking,CALI,HOROZ,5
+Dry Bean,Stacking,CALI,SEKER,2
+Dry Bean,Stacking,CALI,SIRA,2
+Dry Bean,Stacking,DERMASON,BARBUNYA,0
+Dry Bean,Stacking,DERMASON,BOMBAY,0
+Dry Bean,Stacking,DERMASON,CALI,0
+Dry Bean,Stacking,DERMASON,DERMASON,653
+Dry Bean,Stacking,DERMASON,HOROZ,0
+Dry Bean,Stacking,DERMASON,SEKER,11
+Dry Bean,Stacking,DERMASON,SIRA,45
+Dry Bean,Stacking,HOROZ,BARBUNYA,1
+Dry Bean,Stacking,HOROZ,BOMBAY,0
+Dry Bean,Stacking,HOROZ,CALI,7
+Dry Bean,Stacking,HOROZ,DERMASON,5
+Dry Bean,Stacking,HOROZ,HOROZ,350
+Dry Bean,Stacking,HOROZ,SEKER,0
+Dry Bean,Stacking,HOROZ,SIRA,9
+Dry Bean,Stacking,SEKER,BARBUNYA,5
+Dry Bean,Stacking,SEKER,BOMBAY,0
+Dry Bean,Stacking,SEKER,CALI,0
+Dry Bean,Stacking,SEKER,DERMASON,6
+Dry Bean,Stacking,SEKER,HOROZ,0
+Dry Bean,Stacking,SEKER,SEKER,388
+Dry Bean,Stacking,SEKER,SIRA,7
+Dry Bean,Stacking,SIRA,BARBUNYA,3
+Dry Bean,Stacking,SIRA,BOMBAY,0
+Dry Bean,Stacking,SIRA,CALI,1
+Dry Bean,Stacking,SIRA,DERMASON,42
+Dry Bean,Stacking,SIRA,HOROZ,7
+Dry Bean,Stacking,SIRA,SEKER,7
+Dry Bean,Stacking,SIRA,SIRA,467

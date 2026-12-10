@@ -1,0 +1,5 @@
+Набор,Модель,CV F1 macro,learning_rate,max_depth,n_estimators
+Credit Approval,XGBoost,0.8865728669514515,0.05,6,200
+Credit Approval,LightGBM,0.8792469867558855,0.05,6,200
+Dry Bean,XGBoost,0.9419973928032104,0.05,6,200
+Dry Bean,LightGBM,0.9416233597882739,0.05,6,100
