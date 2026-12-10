@@ -8,6 +8,7 @@
 | 4 | Сравнительный анализ алгоритмов классификации | Google Colab | Credit Approval, Dry Bean |
 | 5 | Ансамблевые методы классификации | Google Colab | Credit Approval, Dry Bean (повторно из ЛР № 4 по заданию) |
 | 6 | Методы автоматической кластеризации данных | Google Colab | Seeds, Wholesale Customers |
+| 7 | Методы снижения размерности данных | Google Colab | Digits, Breast Cancer Wisconsin (Diagnostic) |
 
 ## Лабораторная работа 1
 
@@ -123,5 +124,15 @@ python -m streamlit run lab3/app.py
 Метод «локтя» дал **k = 3** на обоих наборах. На общем подмножестве Seeds лучший силуэт у **DBSCAN (0,5419)** при 55 шумовых точках из 210. На общем подмножестве Wholesale Customers лучший силуэт у **K-Means (0,2721)**. При полном покрытии Wholesale Customers его силуэт равен **0,2583**.
 
 В Colab выберите **Среда выполнения → Выполнить все**. Блокнот работает на CPU, загружает исходные файлы UCI и создаёт `lab6/lab6_results.zip`, который можно скачать из панели **Файлы**. Сохранённые в репозитории результаты получены локальным прогоном блокнота.
+
+## Лабораторная работа 7
+
+- [Открыть в Google Colab](https://colab.research.google.com/github/Shidemi/data-analysis-visualization-labs/blob/main/lab7/lab7_colab.ipynb) или [скачать блокнот](lab7/lab7_colab.ipynb). Внутри все три части задания с пояснениями, формулами, кодом, сохранённым выводом, графиками и разбором результатов.
+- Наборы поставляются со scikit-learn. [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) содержит 1 797 изображений с 64 признаками, [Wisconsin Diagnostic](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html) — 569 наблюдений с 30 признаками.
+- [Графики](lab7/figures) включают кривые дисперсии PCA, двумерные проекции PCA, t-SNE и UMAP и сравнение гиперпараметров нелинейных методов.
+- [Результаты](lab7/outputs) содержат аудит, координаты проекций, метрики, предсказания, [пороги PCA](lab7/outputs/pca_thresholds.csv) и [сравнение SVM](lab7/outputs/validation.csv) до и после PCA.
+- [Отчёт для защиты](lab7/report.docx) содержит ход работы, графики и фактические результаты.
+
+В Colab выберите **Среда выполнения → Выполнить все**. Блокнот работает на CPU, устанавливает `umap-learn` и сохраняет `lab7/lab7_results.zip`, который можно скачать из панели **Файлы**. Выводы и графики в репозитории сохранены после локального прогона ноутбука в Jupyter.
 
 [Условия курса](AGENTS.md).

@@ -1,0 +1,13 @@
+Код,Объекты,Класс,Набор
+0,178,0,Digits
+1,182,1,Digits
+2,177,2,Digits
+3,183,3,Digits
+4,181,4,Digits
+5,182,5,Digits
+6,181,6,Digits
+7,179,7,Digits
+8,174,8,Digits
+9,180,9,Digits
+0,212,malignant,Wisconsin Diagnostic
+1,357,benign,Wisconsin Diagnostic
