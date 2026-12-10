@@ -1,0 +1,9 @@
+Набор,Модель,CV F1 macro,Комбинаций,Параметры
+credit_approval,kNN,0.8550959310347201,8,"{'n_neighbors': 11, 'weights': 'distance'}"
+credit_approval,Decision Tree,0.8583598826227876,12,"{'max_depth': 4, 'min_samples_leaf': 15}"
+credit_approval,SVM,0.8713054594769559,9,"{'C': 0.1, 'kernel': 'linear'}"
+credit_approval,MLP,0.8261255742066951,6,"{'alpha': 0.0001, 'hidden_layer_sizes': (100,)}"
+dry_bean,kNN,0.9374432485306488,8,"{'n_neighbors': 21, 'weights': 'distance'}"
+dry_bean,Decision Tree,0.9216939254681782,12,"{'max_depth': None, 'min_samples_leaf': 15}"
+dry_bean,SVM,0.9435682406547615,9,"{'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}"
+dry_bean,MLP,0.9376513082279241,6,"{'alpha': 0.01, 'hidden_layer_sizes': (100,)}"

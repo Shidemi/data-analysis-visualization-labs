@@ -1,0 +1,213 @@
+Набор,Модель,Факт,Прогноз,Количество
+credit_approval,kNN,+,+,47
+credit_approval,kNN,+,-,14
+credit_approval,kNN,-,+,10
+credit_approval,kNN,-,-,67
+credit_approval,Decision Tree,+,+,46
+credit_approval,Decision Tree,+,-,15
+credit_approval,Decision Tree,-,+,7
+credit_approval,Decision Tree,-,-,70
+credit_approval,SVM,+,+,53
+credit_approval,SVM,+,-,8
+credit_approval,SVM,-,+,21
+credit_approval,SVM,-,-,56
+credit_approval,MLP,+,+,47
+credit_approval,MLP,+,-,14
+credit_approval,MLP,-,+,8
+credit_approval,MLP,-,-,69
+dry_bean,kNN,BARBUNYA,BARBUNYA,231
+dry_bean,kNN,BARBUNYA,BOMBAY,0
+dry_bean,kNN,BARBUNYA,CALI,21
+dry_bean,kNN,BARBUNYA,DERMASON,0
+dry_bean,kNN,BARBUNYA,HOROZ,1
+dry_bean,kNN,BARBUNYA,SEKER,4
+dry_bean,kNN,BARBUNYA,SIRA,8
+dry_bean,kNN,BOMBAY,BARBUNYA,0
+dry_bean,kNN,BOMBAY,BOMBAY,104
+dry_bean,kNN,BOMBAY,CALI,0
+dry_bean,kNN,BOMBAY,DERMASON,0
+dry_bean,kNN,BOMBAY,HOROZ,0
+dry_bean,kNN,BOMBAY,SEKER,0
+dry_bean,kNN,BOMBAY,SIRA,0
+dry_bean,kNN,CALI,BARBUNYA,2
+dry_bean,kNN,CALI,BOMBAY,0
+dry_bean,kNN,CALI,CALI,314
+dry_bean,kNN,CALI,DERMASON,0
+dry_bean,kNN,CALI,HOROZ,6
+dry_bean,kNN,CALI,SEKER,2
+dry_bean,kNN,CALI,SIRA,2
+dry_bean,kNN,DERMASON,BARBUNYA,0
+dry_bean,kNN,DERMASON,BOMBAY,0
+dry_bean,kNN,DERMASON,CALI,0
+dry_bean,kNN,DERMASON,DERMASON,646
+dry_bean,kNN,DERMASON,HOROZ,0
+dry_bean,kNN,DERMASON,SEKER,15
+dry_bean,kNN,DERMASON,SIRA,48
+dry_bean,kNN,HOROZ,BARBUNYA,0
+dry_bean,kNN,HOROZ,BOMBAY,0
+dry_bean,kNN,HOROZ,CALI,11
+dry_bean,kNN,HOROZ,DERMASON,4
+dry_bean,kNN,HOROZ,HOROZ,349
+dry_bean,kNN,HOROZ,SEKER,0
+dry_bean,kNN,HOROZ,SIRA,8
+dry_bean,kNN,SEKER,BARBUNYA,5
+dry_bean,kNN,SEKER,BOMBAY,0
+dry_bean,kNN,SEKER,CALI,0
+dry_bean,kNN,SEKER,DERMASON,6
+dry_bean,kNN,SEKER,HOROZ,0
+dry_bean,kNN,SEKER,SEKER,382
+dry_bean,kNN,SEKER,SIRA,13
+dry_bean,kNN,SIRA,BARBUNYA,3
+dry_bean,kNN,SIRA,BOMBAY,0
+dry_bean,kNN,SIRA,CALI,1
+dry_bean,kNN,SIRA,DERMASON,46
+dry_bean,kNN,SIRA,HOROZ,6
+dry_bean,kNN,SIRA,SEKER,7
+dry_bean,kNN,SIRA,SIRA,464
+dry_bean,Decision Tree,BARBUNYA,BARBUNYA,234
+dry_bean,Decision Tree,BARBUNYA,BOMBAY,0
+dry_bean,Decision Tree,BARBUNYA,CALI,18
+dry_bean,Decision Tree,BARBUNYA,DERMASON,1
+dry_bean,Decision Tree,BARBUNYA,HOROZ,2
+dry_bean,Decision Tree,BARBUNYA,SEKER,2
+dry_bean,Decision Tree,BARBUNYA,SIRA,8
+dry_bean,Decision Tree,BOMBAY,BARBUNYA,0
+dry_bean,Decision Tree,BOMBAY,BOMBAY,103
+dry_bean,Decision Tree,BOMBAY,CALI,1
+dry_bean,Decision Tree,BOMBAY,DERMASON,0
+dry_bean,Decision Tree,BOMBAY,HOROZ,0
+dry_bean,Decision Tree,BOMBAY,SEKER,0
+dry_bean,Decision Tree,BOMBAY,SIRA,0
+dry_bean,Decision Tree,CALI,BARBUNYA,13
+dry_bean,Decision Tree,CALI,BOMBAY,0
+dry_bean,Decision Tree,CALI,CALI,303
+dry_bean,Decision Tree,CALI,DERMASON,0
+dry_bean,Decision Tree,CALI,HOROZ,5
+dry_bean,Decision Tree,CALI,SEKER,2
+dry_bean,Decision Tree,CALI,SIRA,3
+dry_bean,Decision Tree,DERMASON,BARBUNYA,0
+dry_bean,Decision Tree,DERMASON,BOMBAY,0
+dry_bean,Decision Tree,DERMASON,CALI,0
+dry_bean,Decision Tree,DERMASON,DERMASON,636
+dry_bean,Decision Tree,DERMASON,HOROZ,2
+dry_bean,Decision Tree,DERMASON,SEKER,14
+dry_bean,Decision Tree,DERMASON,SIRA,57
+dry_bean,Decision Tree,HOROZ,BARBUNYA,3
+dry_bean,Decision Tree,HOROZ,BOMBAY,0
+dry_bean,Decision Tree,HOROZ,CALI,10
+dry_bean,Decision Tree,HOROZ,DERMASON,5
+dry_bean,Decision Tree,HOROZ,HOROZ,347
+dry_bean,Decision Tree,HOROZ,SEKER,0
+dry_bean,Decision Tree,HOROZ,SIRA,7
+dry_bean,Decision Tree,SEKER,BARBUNYA,3
+dry_bean,Decision Tree,SEKER,BOMBAY,0
+dry_bean,Decision Tree,SEKER,CALI,1
+dry_bean,Decision Tree,SEKER,DERMASON,13
+dry_bean,Decision Tree,SEKER,HOROZ,0
+dry_bean,Decision Tree,SEKER,SEKER,379
+dry_bean,Decision Tree,SEKER,SIRA,10
+dry_bean,Decision Tree,SIRA,BARBUNYA,5
+dry_bean,Decision Tree,SIRA,BOMBAY,0
+dry_bean,Decision Tree,SIRA,CALI,1
+dry_bean,Decision Tree,SIRA,DERMASON,58
+dry_bean,Decision Tree,SIRA,HOROZ,10
+dry_bean,Decision Tree,SIRA,SEKER,15
+dry_bean,Decision Tree,SIRA,SIRA,438
+dry_bean,SVM,BARBUNYA,BARBUNYA,242
+dry_bean,SVM,BARBUNYA,BOMBAY,0
+dry_bean,SVM,BARBUNYA,CALI,15
+dry_bean,SVM,BARBUNYA,DERMASON,0
+dry_bean,SVM,BARBUNYA,HOROZ,0
+dry_bean,SVM,BARBUNYA,SEKER,3
+dry_bean,SVM,BARBUNYA,SIRA,5
+dry_bean,SVM,BOMBAY,BARBUNYA,0
+dry_bean,SVM,BOMBAY,BOMBAY,104
+dry_bean,SVM,BOMBAY,CALI,0
+dry_bean,SVM,BOMBAY,DERMASON,0
+dry_bean,SVM,BOMBAY,HOROZ,0
+dry_bean,SVM,BOMBAY,SEKER,0
+dry_bean,SVM,BOMBAY,SIRA,0
+dry_bean,SVM,CALI,BARBUNYA,10
+dry_bean,SVM,CALI,BOMBAY,0
+dry_bean,SVM,CALI,CALI,306
+dry_bean,SVM,CALI,DERMASON,0
+dry_bean,SVM,CALI,HOROZ,6
+dry_bean,SVM,CALI,SEKER,2
+dry_bean,SVM,CALI,SIRA,2
+dry_bean,SVM,DERMASON,BARBUNYA,0
+dry_bean,SVM,DERMASON,BOMBAY,0
+dry_bean,SVM,DERMASON,CALI,0
+dry_bean,SVM,DERMASON,DERMASON,655
+dry_bean,SVM,DERMASON,HOROZ,0
+dry_bean,SVM,DERMASON,SEKER,11
+dry_bean,SVM,DERMASON,SIRA,43
+dry_bean,SVM,HOROZ,BARBUNYA,2
+dry_bean,SVM,HOROZ,BOMBAY,0
+dry_bean,SVM,HOROZ,CALI,7
+dry_bean,SVM,HOROZ,DERMASON,5
+dry_bean,SVM,HOROZ,HOROZ,349
+dry_bean,SVM,HOROZ,SEKER,0
+dry_bean,SVM,HOROZ,SIRA,9
+dry_bean,SVM,SEKER,BARBUNYA,5
+dry_bean,SVM,SEKER,BOMBAY,0
+dry_bean,SVM,SEKER,CALI,1
+dry_bean,SVM,SEKER,DERMASON,5
+dry_bean,SVM,SEKER,HOROZ,0
+dry_bean,SVM,SEKER,SEKER,387
+dry_bean,SVM,SEKER,SIRA,8
+dry_bean,SVM,SIRA,BARBUNYA,3
+dry_bean,SVM,SIRA,BOMBAY,0
+dry_bean,SVM,SIRA,CALI,2
+dry_bean,SVM,SIRA,DERMASON,51
+dry_bean,SVM,SIRA,HOROZ,5
+dry_bean,SVM,SIRA,SEKER,7
+dry_bean,SVM,SIRA,SIRA,459
+dry_bean,MLP,BARBUNYA,BARBUNYA,237
+dry_bean,MLP,BARBUNYA,BOMBAY,0
+dry_bean,MLP,BARBUNYA,CALI,18
+dry_bean,MLP,BARBUNYA,DERMASON,0
+dry_bean,MLP,BARBUNYA,HOROZ,0
+dry_bean,MLP,BARBUNYA,SEKER,4
+dry_bean,MLP,BARBUNYA,SIRA,6
+dry_bean,MLP,BOMBAY,BARBUNYA,0
+dry_bean,MLP,BOMBAY,BOMBAY,104
+dry_bean,MLP,BOMBAY,CALI,0
+dry_bean,MLP,BOMBAY,DERMASON,0
+dry_bean,MLP,BOMBAY,HOROZ,0
+dry_bean,MLP,BOMBAY,SEKER,0
+dry_bean,MLP,BOMBAY,SIRA,0
+dry_bean,MLP,CALI,BARBUNYA,10
+dry_bean,MLP,CALI,BOMBAY,0
+dry_bean,MLP,CALI,CALI,307
+dry_bean,MLP,CALI,DERMASON,0
+dry_bean,MLP,CALI,HOROZ,5
+dry_bean,MLP,CALI,SEKER,2
+dry_bean,MLP,CALI,SIRA,2
+dry_bean,MLP,DERMASON,BARBUNYA,0
+dry_bean,MLP,DERMASON,BOMBAY,0
+dry_bean,MLP,DERMASON,CALI,0
+dry_bean,MLP,DERMASON,DERMASON,646
+dry_bean,MLP,DERMASON,HOROZ,0
+dry_bean,MLP,DERMASON,SEKER,12
+dry_bean,MLP,DERMASON,SIRA,51
+dry_bean,MLP,HOROZ,BARBUNYA,1
+dry_bean,MLP,HOROZ,BOMBAY,0
+dry_bean,MLP,HOROZ,CALI,9
+dry_bean,MLP,HOROZ,DERMASON,5
+dry_bean,MLP,HOROZ,HOROZ,352
+dry_bean,MLP,HOROZ,SEKER,0
+dry_bean,MLP,HOROZ,SIRA,5
+dry_bean,MLP,SEKER,BARBUNYA,7
+dry_bean,MLP,SEKER,BOMBAY,0
+dry_bean,MLP,SEKER,CALI,0
+dry_bean,MLP,SEKER,DERMASON,5
+dry_bean,MLP,SEKER,HOROZ,0
+dry_bean,MLP,SEKER,SEKER,386
+dry_bean,MLP,SEKER,SIRA,8
+dry_bean,MLP,SIRA,BARBUNYA,3
+dry_bean,MLP,SIRA,BOMBAY,0
+dry_bean,MLP,SIRA,CALI,1
+dry_bean,MLP,SIRA,DERMASON,42
+dry_bean,MLP,SIRA,HOROZ,5
+dry_bean,MLP,SIRA,SEKER,9
+dry_bean,MLP,SIRA,SIRA,467

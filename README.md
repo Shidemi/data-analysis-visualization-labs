@@ -5,6 +5,7 @@
 | 1 | Настройка среды разработки и управление виртуальными окружениями | Anaconda Jupyter Notebook | Iris, Wine |
 | 2 | Разведочный анализ данных | Anaconda Jupyter Notebook | Auto MPG, Palmer Penguins |
 | 3 | Линейная регрессия | Anaconda Jupyter Notebook | Cars (R datasets), Advertising (ISL) |
+| 4 | Сравнительный анализ алгоритмов классификации | Google Colab | Credit Approval, Dry Bean |
 
 ## Лабораторная работа 1
 
@@ -85,4 +86,16 @@ python -m streamlit run lab3/app.py
 
 Приложение загружает модель из `lab3/outputs/advertising_model.joblib`. Ползунки меняют бюджеты, а список над графиком выбирает канал, для которого показана линия прогноза.
 
-[Условия курса](AGENTS.md). Следующие работы размещаются в папках `lab4/` и далее.
+## Лабораторная работа 4
+
+- [Открыть в Google Colab](https://colab.research.google.com/github/Shidemi/data-analysis-visualization-labs/blob/main/lab4/lab4_colab.ipynb) или [скачать блокнот](lab4/lab4_colab.ipynb). Внутри все три части задания с сохранённым выводом.
+- [Отчёт для защиты](lab4/report.docx) — постановка задач, методика, лучшие гиперпараметры, тестовые метрики и матрицы ошибок.
+- [Исходные данные](lab4/data) — Credit Approval, J. R. Quinlan ([UCI, CC BY 4.0](https://doi.org/10.24432/C5FS30)), и Dry Bean, M. Koklu и I. A. Özkan ([UCI, CC BY 4.0](https://doi.org/10.24432/C50S4B)).
+- [Результаты](lab4/outputs) — базовые и итоговые метрики, результаты перебора, классификационные отчёты, матрицы ошибок и прогнозы.
+- [Графики](lab4/figures) — матрицы ошибок, зависимость CV macro-F1 от числа соседей kNN и [интерактивная матрица Plotly](lab4/figures/confusion_explorer.html). Для просмотра HTML скачайте его и откройте в браузере.
+
+По тестовому macro-F1 на Credit Approval лидирует **MLP (0,8364)**, а на Dry Bean — **SVM (0,9347)**. Подбор повысил тестовый macro-F1 у одной из четырёх моделей на Credit Approval и у трёх из четырёх на Dry Bean.
+
+В Colab выберите **Среда выполнения → Выполнить все**. Блокнот на CPU автоматически получает оба набора данных, обучает четыре базовые модели на каждом наборе и подбирает параметры через `GridSearchCV` с пятью стратифицированными фолдами. В панели **Файлы** доступны `lab4/figures/`, `lab4/outputs/` и архив `lab4/lab4_results.zip`.
+
+[Условия курса](AGENTS.md). Следующие работы размещаются в папках `lab5/` и далее.
