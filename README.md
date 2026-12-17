@@ -138,12 +138,17 @@ python -m streamlit run lab3/app.py
 
 ## Лабораторная работа 8
 
+- [Открыть в Google Colab](https://colab.research.google.com/github/Shidemi/data-analysis-visualization-labs/blob/main/lab8/lab8_colab.ipynb) или [скачать ноутбук Colab](lab8/lab8_colab.ipynb). Внутри пошаговые пояснения, сохранённый вывод и графики.
 - [Блокнот Anaconda](lab8/lab8_anaconda.ipynb) содержит анализ двух таблиц, запросы к LLM, программную реализацию признаков, оценку предложений и проверку гипотез.
 - [Отчёт для защиты](lab8/report.docx) описывает ход работы, результаты тестов и проверку чисел в отчётах модели.
 - [Источники и CSV](lab8/data) содержат сведения о Customer Shopping Trends и Customer Shopping Behavior.
 - [Результаты](lab8/outputs) содержат статистики, JSON-метрики, входы и ответы API, экспертные оценки и тесты. Отдельно доступны Markdown-отчёты по [Customer Shopping Trends](lab8/outputs/shopping_trends/management_report.md) и [Customer Shopping Behavior](lab8/outputs/retail_transactions/management_report.md). [Графики](lab8/figures) включают матрицы Пирсона и проверки связей на полных таблицах.
 
 Сохранённые ответы получены от **Ministral 3 3B Instruct** через локальный HTTP API MLX. В Customer Shopping Trends связь чека с оценкой не достигла уровня значимости 0,05 (ρ = 0,0304, p = 0,0578). В Customer Shopping Behavior более долгой доставке сопутствовали более низкие оценки (ρ = −0,2626, p < 0,001, n = 10 000). Связь сохранилась при проверке по одной транзакции на клиента.
+
+### Запуск в Google Colab
+
+Выберите CPU и выполните все ячейки. Блокнот загружает исходные файлы и заново рассчитывает статистики, тесты и графики. По умолчанию он воспроизводит запросы с сохранёнными ответами Ministral. Для новых запросов добавьте `OPENROUTER_API_KEY` в Secrets и включите `USE_OPENROUTER` в первой ячейке. После выполнения в панели «Файлы» появится `lab8_colab_results.zip`.
 
 ### Запуск в Anaconda
 
